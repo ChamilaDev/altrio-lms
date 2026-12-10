@@ -29,6 +29,7 @@
   --deep: #1e1240;
   --deep-2: #2d1b5e;
   --deep-ink: #cfc4f5;
+  --gold: #fcd34d; /* streak flame on deep surfaces */
 
   --green: #047857;  --green-bg: #e3f6ee;
   --amber: #a15c07;  --amber-bg: #fdf3d6;
@@ -85,6 +86,7 @@
   --color-deep: var(--deep);
   --color-deep-2: var(--deep-2);
   --color-deep-ink: var(--deep-ink);
+  --color-gold: var(--gold);
   --color-green: var(--green);
   --color-green-bg: var(--green-bg);
   --color-amber: var(--amber);

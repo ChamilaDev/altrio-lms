@@ -1,5 +1,7 @@
 import { createBrowserRouter, Navigate } from "react-router-dom"
 
+import { AppShell } from "@/components/layout/AppShell"
+import { RedirectIfSignedIn, RequireRole } from "@/components/layout/RouteGuards"
 import NotFound from "@/pages/NotFound"
 import SignIn from "@/pages/SignIn"
 import SAssignments from "@/pages/student/Assignments"
@@ -23,38 +25,63 @@ import TSettings from "@/pages/teacher/Settings"
 import TStaff from "@/pages/teacher/Staff"
 import TStudents from "@/pages/teacher/Students"
 
-// Shells (TeacherSidebar / StudentSidebar) and session guards wrap /t and /s in a later step.
+/** `handle.title` is shown in the top bar and the browser tab. */
+export interface RouteHandle {
+  title: string
+}
+const t = (title: string): RouteHandle => ({ title })
+
 export const router = createBrowserRouter([
   { path: "/", element: <Navigate to="/login" replace /> },
-  { path: "/login", element: <SignIn /> },
+  {
+    path: "/login",
+    handle: t("Sign in"),
+    element: (
+      <RedirectIfSignedIn>
+        <SignIn />
+      </RedirectIfSignedIn>
+    ),
+  },
   {
     path: "/t",
+    element: (
+      <RequireRole role="teacher">
+        <AppShell role="teacher" />
+      </RequireRole>
+    ),
     children: [
-      { index: true, element: <TDashboard /> },
-      { path: "students", element: <TStudents /> },
-      { path: "batches", element: <TBatches /> },
-      { path: "courses", element: <TCourses /> },
-      { path: "courses/:id", element: <TCourseBuilder /> },
-      { path: "assessments", element: <TAssessments /> },
-      { path: "payments", element: <TPayments /> },
-      { path: "staff", element: <TStaff /> },
-      { path: "live", element: <TLive /> },
-      { path: "announcements", element: <TAnnouncements /> },
-      { path: "settings", element: <TSettings /> },
+      { index: true, handle: t("Dashboard"), element: <TDashboard /> },
+      { path: "students", handle: t("Students"), element: <TStudents /> },
+      { path: "batches", handle: t("Batches & teams"), element: <TBatches /> },
+      { path: "courses", handle: t("Courses"), element: <TCourses /> },
+      { path: "courses/:id", handle: t("Course builder"), element: <TCourseBuilder /> },
+      { path: "assessments", handle: t("Assessments"), element: <TAssessments /> },
+      { path: "payments", handle: t("Payments"), element: <TPayments /> },
+      { path: "staff", handle: t("Staff & permissions"), element: <TStaff /> },
+      { path: "live", handle: t("Live classes"), element: <TLive /> },
+      { path: "announcements", handle: t("Announcements"), element: <TAnnouncements /> },
+      { path: "settings", handle: t("Settings"), element: <TSettings /> },
+      { path: "*", handle: t("Not found"), element: <NotFound /> },
     ],
   },
   {
     path: "/s",
+    element: (
+      <RequireRole role="student">
+        <AppShell role="student" />
+      </RequireRole>
+    ),
     children: [
-      { index: true, element: <SHome /> },
-      { path: "join", element: <SJoin /> },
-      { path: "courses/:id", element: <SCoursePlayer /> },
-      { path: "quiz/:id", element: <SQuiz /> },
-      { path: "assignments", element: <SAssignments /> },
-      { path: "live", element: <SLive /> },
-      { path: "fees", element: <SFees /> },
-      { path: "certificates", element: <SCertificates /> },
-      { path: "settings", element: <SSettings /> },
+      { index: true, handle: t("Home"), element: <SHome /> },
+      { path: "join", handle: t("Join & enroll"), element: <SJoin /> },
+      { path: "courses/:id", handle: t("Course"), element: <SCoursePlayer /> },
+      { path: "quiz/:id", handle: t("Quiz"), element: <SQuiz /> },
+      { path: "assignments", handle: t("Assignments"), element: <SAssignments /> },
+      { path: "live", handle: t("Live classes"), element: <SLive /> },
+      { path: "fees", handle: t("My fees"), element: <SFees /> },
+      { path: "certificates", handle: t("Certificates"), element: <SCertificates /> },
+      { path: "settings", handle: t("Settings"), element: <SSettings /> },
+      { path: "*", handle: t("Not found"), element: <NotFound /> },
     ],
   },
   { path: "*", element: <NotFound /> },
