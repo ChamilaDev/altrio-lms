@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Altrio LMS — Teacher · Batches & teams</title>
+
+<link rel="stylesheet" href="./altrio.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<div class="kp app" style="min-height: 980px; position: relative">
+<aside class="side" aria-label="Workspace navigation">
+<div style="padding: 4px 6px 12px"><span class="row ff" style="gap: 10px; font-size: 21px; font-weight: 700; letter-spacing: -.02em"><span style="width: 34px; height: 34px; border-radius: 10px; background: var(--brand); color: #fff; display: grid; place-items: center"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5zM12 6.5V19"></path></svg></span>Altrio<span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; padding: 3px 7px; border-radius: 6px; background: var(--brand-soft); color: var(--brand-ink); margin-left: -4px">LMS</span></span>
+</div>
+<button type="button" class="row" style="gap: 10px; padding: 10px; border-radius: 12px; border: 1px solid var(--line); background: var(--sunken); font: inherit; text-align: left; cursor: pointer; margin-bottom: 6px">
+<span style="width: 34px; height: 34px; border-radius: 9px; background: #1e1240; color: #c4b5fd; display: grid; place-items: center; font-weight: 700; font-family: Outfit">DP</span>
+<span class="col grow" style="min-width: 0"><b class="sm" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Dilshan Physics Academy</b><span class="xs t3">Owner · Pro plan</span></span><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9l4-4 4 4M8 15l4 4 4-4"></path></svg>
+</button>
+<nav class="col" aria-label="Main" style="gap: 2px">
+<p class="grp">Workspace</p>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg>Dashboard</a>
+<a class="navi" href="TStudents.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"></path></svg>Students<span class="cnt">412</span></a>
+<a class="navi on" href="TBatches.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>Batches &amp; teams</a>
+<a class="navi" href="TCourses.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5zM20 17v5H6.5A2.5 2.5 0 0 1 4 19.5"></path></svg>Courses</a>
+<a class="navi" href="TGrades.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>Assessments<span class="cnt">38</span></a>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM16.2 7.8a6 6 0 0 1 0 8.4M7.8 16.2a6 6 0 0 1 0-8.4M19 5a10 10 0 0 1 0 14M5 19A10 10 0 0 1 5 5"></path></svg>Live classes</a>
+<p class="grp">Manage</p>
+<a class="navi" href="TPayments.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3zM3 7l3-4h12l3 4M16 14h.01"></path></svg>Payments</a>
+<a class="navi" href="TStaff.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>Staff &amp; permissions</a>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11v3a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1zM16 8a5 5 0 0 1 0 8"></path></svg>Announcements</a>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg>Settings</a>
+</nav>
+<span class="grow"></span>
+<div class="col" style="gap: 10px; padding: 14px; border-radius: 14px; background: var(--brand-soft); margin-top: 16px">
+<div class="row sp xs"><b style="color: var(--brand-ink)">Storage</b><span class="t2">38.4 of 100 GB</span></div>
+<div class="bar"><span style="width: 38%"></span></div>
+<span class="xs t2">Videos use 31.2 GB</span>
+</div>
+<a href="Main.dc.html" class="row" style="gap: 10px; padding: 10px 8px; margin-top: 6px; border-top: 1px solid var(--line)"><span class="av" style="width: 34px; height: 34px; background: #ede9fe; color: #5b21b6">DF</span><span class="col grow"><b class="sm">Dilshan Fernando</b><span class="xs t3">dilshan@dpa.lk</span></span><span class="t3"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"></path></svg></span></a>
+</aside>
+
+<div class="main">
+<header class="top">
+<h1 class="h2" style="font-size: 18px">Batches & teams</h1>
+<span class="grow"></span>
+<label class="search hide-m"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3"></path></svg><input type="search" placeholder="Search students, courses, batches…" aria-label="Search"><kbd>⌘K</kbd></label>
+<button class="icb" type="button" aria-label="Notifications"><svg class="i s20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"></path></svg><span style="position: absolute; top: 8px; right: 9px; width: 8px; height: 8px; border-radius: 50%; background: var(--red); border: 2px solid #fff"></span></button>
+<button class="btn btn-p" type="button"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>Create</button>
+</header>
+
+<div class="page">
+<div class="row sp wr up a1" style="gap: 16px">
+<div class="col" style="gap: 4px"><h2 class="h1">Batches &amp; teams</h2><p class="t2">Group students by exam year, class type or any team you like. Each batch has its own schedule, courses, staff and fee.</p></div>
+<button class="btn btn-p" type="button" onClick="{{openNew}}"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>New batch</button>
+</div>
+<div class="row wr up a2" style="gap: 6px"><sc-for list="{{types}}" as="t" hint-placeholder-count="5"><button type="button" class="{{t.cls}}" aria-pressed="{{t.sel}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for></div>
+<div class="g-m1" style="display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 20px; align-items: start">
+<div class="g-m1" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+<sc-for list="{{list}}" as="b" hint-placeholder-count="6">
+<button type="button" class="card lift up" onClick="{{b.pick}}" aria-pressed="{{b.sel}}" style="padding: 18px; text-align: left; font: inherit; color: inherit; cursor: pointer; display: flex; flex-direction: column; gap: 14px; border-color: {{b.bd}}; box-shadow: {{b.ring}}; animation-delay: {{b.d}}">
+<div class="row sp"><span class="row" style="gap: 10px"><span style="width: 40px; height: 40px; border-radius: 11px; display: grid; place-items: center; font-family: Outfit; font-weight: 700; font-size: 13px; {{b.ic}}">{{b.short}}</span><span class="tag {{b.tcls}}">{{b.type}}</span></span><span class="tag {{b.ecls}}">{{b.enroll}}</span></div>
+<div class="col" style="gap: 3px"><b class="h3">{{b.name}}</b><span class="xs t3 row" style="gap: 6px"><svg class="i s13" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4"></path></svg>{{b.when}}</span></div>
+<div class="row sp sm"><span class="row t2" style="gap: 6px"><svg class="i s15" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"></path></svg><b style="color: var(--ink)">{{b.n}}</b> students</span><span class="t2">{{b.fee}}</span></div>
+<div class="col" style="gap: 6px"><div class="row sp xs"><span class="t3">{{b.progLabel}}</span><b>{{b.prog}}</b></div><div class="bar"><span style="width: {{b.prog}}"></span></div></div>
+</button>
+</sc-for>
+</div>
+<aside class="card up a3" style="position: sticky; top: 16px; overflow: hidden">
+<div style="padding: 20px; background: var(--deep); color: #fff" class="col">
+<span class="tag" style="background: #2d1b5e; color: #c4b5fd; align-self: flex-start">{{cur.type}}</span>
+<h3 class="h2" style="margin-top: 10px">{{cur.name}}</h3>
+<div class="row wr sm" style="gap: 14px; margin-top: 10px; color: #cfc6ee"><span class="row" style="gap: 6px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"></path></svg>{{cur.n}} students</span><span class="row" style="gap: 6px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3zM3 7l3-4h12l3 4M16 14h.01"></path></svg>{{cur.fee}}</span></div>
+</div>
+<div class="col" style="padding: 18px 20px; gap: 18px">
+<div class="col" style="gap: 8px"><b class="xs t3" style="letter-spacing: .06em; text-transform: uppercase">Schedule</b><sc-for list="{{cur.slots}}" as="s" hint-placeholder-count="2"><div class="row sm" style="gap: 10px"><span class="tag t-v" style="width: 44px; justify-content: center">{{s.d}}</span><span class="grow">{{s.t}}</span><span class="t3 xs">{{s.where}}</span></div></sc-for></div>
+<div class="col" style="gap: 8px"><b class="xs t3" style="letter-spacing: .06em; text-transform: uppercase">Courses in this batch</b><sc-for list="{{cur.courses}}" as="c" hint-placeholder-count="3"><div class="row sm" style="gap: 10px; padding: 8px 10px; border-radius: 10px; background: var(--sunken)"><svg class="i s15" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5zM20 17v5H6.5A2.5 2.5 0 0 1 4 19.5"></path></svg><span class="grow">{{c}}</span><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></div></sc-for></div>
+<div class="col" style="gap: 8px"><b class="xs t3" style="letter-spacing: .06em; text-transform: uppercase">Staff</b><sc-for list="{{cur.staff}}" as="s" hint-placeholder-count="2"><div class="row sm" style="gap: 10px"><span class="av" style="width: 28px; height: 28px; {{s.av}}">{{s.ini}}</span><span class="grow"><b>{{s.name}}</b> <span class="t3">· {{s.role}}</span></span></div></sc-for></div>
+<div class="col" style="gap: 8px"><b class="xs t3" style="letter-spacing: .06em; text-transform: uppercase">How students join</b><div class="seg" role="group" aria-label="Enrollment"><sc-for list="{{modes}}" as="m" hint-placeholder-count="3"><button type="button" class="{{m.cls}}" onClick="{{m.pick}}">{{m.label}}</button></sc-for></div><span class="xs t3">{{modeHelp}}</span></div>
+<div class="row" style="gap: 8px"><a class="btn btn-p" href="TStudents.dc.html" style="flex: 1"><svg class="i s15" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"></path></svg>Assign students</a><button class="btn btn-s" type="button" aria-label="Edit batch"><svg class="i s15" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7M18.5 2.5a2.1 2.1 0 0 1 3 3L12 15l-4 1 1-4z"></path></svg></button></div>
+</div>
+</aside>
+</div>
+<sc-if value="{{newOpen}}" hint-placeholder-val="{{ false }}">
+<div class="scrim" role="dialog" aria-modal="true" aria-label="New batch">
+<div class="modal" style="width: 640px">
+<div class="cardh" style="padding: 18px 22px"><div class="col"><h3 class="h2">New batch</h3><span class="xs t3">Start from a template. You can change everything later.</span></div><button type="button" class="icb" aria-label="Close" onClick="{{closeNew}}"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"></path></svg></button></div>
+<div class="g-m1" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; padding: 20px 22px">
+<sc-for list="{{templates}}" as="t" hint-placeholder-count="6"><button type="button" class="card lift" onClick="{{t.pick}}" aria-pressed="{{t.sel}}" style="padding: 14px; text-align: left; font: inherit; cursor: pointer; display: flex; flex-direction: column; gap: 6px; border-color: {{t.bd}}"><b class="sm">{{t.label}}</b><span class="xs t3">{{t.desc}}</span></button></sc-for>
+</div>
+<div class="g-m1" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; padding: 0 22px 20px"><label class="field"><span class="flabel">Batch name</span><input class="inp" type="text" value="2028 A/L Physics — Revision"></label><label class="field"><span class="flabel">Monthly fee (LKR)</span><input class="inp" type="text" value="4,500"></label></div>
+<div class="row" style="gap: 8px; justify-content: flex-end; padding: 14px 22px; border-top: 1px solid var(--line)"><button type="button" class="btn btn-s" onClick="{{closeNew}}">Cancel</button><button type="button" class="btn btn-p" onClick="{{closeNew}}">Create batch</button></div>
+</div>
+</div>
+</sc-if>
+</div>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":980}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const st = this.state || {};
+    const ty = st.ty || 'All';
+    const pick = st.pick ?? 0;
+    const mode = st.mode || {};
+    const tpl = st.tpl ?? 0;
+    const I = (n, r, ini, av) => ({ name: n, role: r, ini, av });
+    const B = [
+      { name: '2027 A/L Physics — Theory', short: '27T', type: 'A/L', tcls: 't-v', ic: 'background: #ede9fe; color: #5b21b6', n: 142, fee: 'LKR 4,000 / month', when: 'Sat 8:00–12:00 · Thu 4:00–6:00 pm', prog: '68%', progLabel: 'Syllabus covered', enroll: 'Approval', ecls: 't-a',
+        slots: [{ d: 'Sat', t: '8:00 am – 12:00 pm', where: 'Main hall + Zoom' }, { d: 'Thu', t: '4:00 – 6:00 pm', where: 'Zoom' }], courses: ['Mechanics Masterclass', 'Current Electricity', 'Waves & Oscillations'], staff: [I('Ishara Jayasuriya', 'Teaching assistant', 'IJ', 'background: #ccfbf1; color: #115e59'), I('Nadeesha Peris', 'Class admin', 'NP', 'background: #fef3c7; color: #92400e')] },
+      { name: '2026 A/L Physics — Revision', short: '26R', type: 'A/L', tcls: 't-v', ic: 'background: #dbeafe; color: #1e3a8a', n: 96, fee: 'LKR 4,500 / month', when: 'Sun 1:00–5:00 pm', prog: '84%', progLabel: 'Revision plan', enroll: 'Approval', ecls: 't-a',
+        slots: [{ d: 'Sun', t: '1:00 – 5:00 pm', where: 'Main hall + YouTube live' }], courses: ['Past papers 2015–2025', 'Model papers'], staff: [I('Ishara Jayasuriya', 'Teaching assistant', 'IJ', 'background: #ccfbf1; color: #115e59')] },
+      { name: '2028 A/L Physics — Theory', short: '28T', type: 'A/L', tcls: 't-v', ic: 'background: #fef3c7; color: #92400e', n: 58, fee: 'LKR 4,000 / month', when: 'Sat 1:30–4:30 pm', prog: '22%', progLabel: 'Syllabus covered', enroll: 'Open', ecls: 't-g',
+        slots: [{ d: 'Sat', t: '1:30 – 4:30 pm', where: 'Main hall' }], courses: ['Measurements & Units', 'Mechanics Masterclass'], staff: [I('Nadeesha Peris', 'Class admin', 'NP', 'background: #fef3c7; color: #92400e')] },
+      { name: 'O/L Science — Grade 11', short: 'O/L', type: 'O/L', tcls: 't-t', ic: 'background: #ccfbf1; color: #115e59', n: 74, fee: 'LKR 2,500 / month', when: 'Wed 3:30–5:30 pm', prog: '71%', progLabel: 'Syllabus covered', enroll: 'Open', ecls: 't-g',
+        slots: [{ d: 'Wed', t: '3:30 – 5:30 pm', where: 'Room 2' }], courses: ['O/L Science — Physics units'], staff: [I('Kasun Abeysekara', 'O/L teacher', 'KA', 'background: #e0e7ff; color: #3730a3')] },
+      { name: 'Physics Paper Class 2026', short: 'PPR', type: 'Paper class', tcls: 't-b', ic: 'background: #fce7f3; color: #9d174d', n: 30, fee: 'LKR 1,500 / month', when: 'Sun 8:00 pm · online', prog: '47%', progLabel: 'Paper 14 of 30', enroll: 'Invite only', ecls: 't-n',
+        slots: [{ d: 'Sun', t: '8:00 – 10:00 pm', where: 'Google Meet' }], courses: ['Weekly papers 1–30'], staff: [I('Ishara Jayasuriya', 'Marker', 'IJ', 'background: #ccfbf1; color: #115e59')] },
+      { name: 'Physics Olympiad Team', short: 'OLY', type: 'Team', tcls: 't-n', ic: 'background: #1e1240; color: #c4b5fd', n: 12, fee: 'Free', when: 'Fortnightly · Fri 7:00 pm', prog: '35%', progLabel: 'Problem sets done', enroll: 'Invite only', ecls: 't-n',
+        slots: [{ d: 'Fri', t: '7:00 – 9:00 pm', where: 'Zoom' }], courses: ['Olympiad problem sets'], staff: [I('Dilshan Fernando', 'Owner', 'DF', 'background: #ede9fe; color: #5b21b6')] }
+    ];
+    const types = ['All', 'A/L', 'O/L', 'Paper class', 'Team'];
+    const list = B.map((b, i) => ({ ...b, i })).filter((b) => ty === 'All' || b.type === ty).map((b, k) => ({ ...b, sel: b.i === pick ? 'true' : 'false', bd: b.i === pick ? 'var(--brand)' : 'var(--line)', ring: b.i === pick ? '0 0 0 3px var(--brand-soft)' : 'var(--sh)', d: (k * 0.05).toFixed(2) + 's', pick: () => this.setState({ pick: b.i }) }));
+    const cur = B[pick];
+    const curMode = mode[pick] || (cur.enroll === 'Open' ? 'open' : cur.enroll === 'Approval' ? 'appr' : 'inv');
+    const help = { open: 'Anyone with the class code can join straight away.', appr: 'Students request to join and you or your staff approve.', inv: 'Only students you add can see this batch.' };
+    const T = [['A/L batch', 'Exam year, weekly theory, monthly fee'], ['O/L batch', 'Grade, weekly class, monthly fee'], ['Revision', 'Past papers and model papers'], ['Paper class', 'Weekly timed papers with marking'], ['Group / team', 'Olympiad, project or study group'], ['Custom', 'Start empty']];
+    return {
+      types: types.map((t) => ({ label: t, cls: 'chip' + (t === ty ? ' on' : ''), sel: t === ty ? 'true' : 'false', pick: () => this.setState({ ty: t }) })),
+      list, cur, modeHelp: help[curMode],
+      modes: [['open', 'Open'], ['appr', 'Approval'], ['inv', 'Invite only']].map(([id, label]) => ({ label, cls: id === curMode ? 'on' : '', pick: () => this.setState({ mode: { ...mode, [pick]: id } }) })),
+      newOpen: !!st.nw, openNew: () => this.setState({ nw: true }), closeNew: () => this.setState({ nw: false }),
+      templates: T.map(([label, desc], i) => ({ label, desc, sel: i === tpl ? 'true' : 'false', bd: i === tpl ? 'var(--brand)' : 'var(--line)', pick: () => this.setState({ tpl: i }) }))
+    };
+  }
+}
+
+</script>
+</body>
+</html>

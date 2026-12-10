@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Altrio LMS — Teacher · Staff & permissions</title>
+
+<link rel="stylesheet" href="./altrio.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<div class="kp app" style="min-height: 1500px; position: relative">
+<aside class="side" aria-label="Workspace navigation">
+<div style="padding: 4px 6px 12px"><span class="row ff" style="gap: 10px; font-size: 21px; font-weight: 700; letter-spacing: -.02em"><span style="width: 34px; height: 34px; border-radius: 10px; background: var(--brand); color: #fff; display: grid; place-items: center"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5zM12 6.5V19"></path></svg></span>Altrio<span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; padding: 3px 7px; border-radius: 6px; background: var(--brand-soft); color: var(--brand-ink); margin-left: -4px">LMS</span></span>
+</div>
+<button type="button" class="row" style="gap: 10px; padding: 10px; border-radius: 12px; border: 1px solid var(--line); background: var(--sunken); font: inherit; text-align: left; cursor: pointer; margin-bottom: 6px">
+<span style="width: 34px; height: 34px; border-radius: 9px; background: #1e1240; color: #c4b5fd; display: grid; place-items: center; font-weight: 700; font-family: Outfit">DP</span>
+<span class="col grow" style="min-width: 0"><b class="sm" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Dilshan Physics Academy</b><span class="xs t3">Owner · Pro plan</span></span><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9l4-4 4 4M8 15l4 4 4-4"></path></svg>
+</button>
+<nav class="col" aria-label="Main" style="gap: 2px">
+<p class="grp">Workspace</p>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg>Dashboard</a>
+<a class="navi" href="TStudents.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"></path></svg>Students<span class="cnt">412</span></a>
+<a class="navi" href="TBatches.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>Batches &amp; teams</a>
+<a class="navi" href="TCourses.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5zM20 17v5H6.5A2.5 2.5 0 0 1 4 19.5"></path></svg>Courses</a>
+<a class="navi" href="TGrades.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>Assessments<span class="cnt">38</span></a>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM16.2 7.8a6 6 0 0 1 0 8.4M7.8 16.2a6 6 0 0 1 0-8.4M19 5a10 10 0 0 1 0 14M5 19A10 10 0 0 1 5 5"></path></svg>Live classes</a>
+<p class="grp">Manage</p>
+<a class="navi" href="TPayments.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3zM3 7l3-4h12l3 4M16 14h.01"></path></svg>Payments</a>
+<a class="navi on" href="TStaff.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>Staff &amp; permissions</a>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11v3a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1zM16 8a5 5 0 0 1 0 8"></path></svg>Announcements</a>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg>Settings</a>
+</nav>
+<span class="grow"></span>
+<div class="col" style="gap: 10px; padding: 14px; border-radius: 14px; background: var(--brand-soft); margin-top: 16px">
+<div class="row sp xs"><b style="color: var(--brand-ink)">Storage</b><span class="t2">38.4 of 100 GB</span></div>
+<div class="bar"><span style="width: 38%"></span></div>
+<span class="xs t2">Videos use 31.2 GB</span>
+</div>
+<a href="Main.dc.html" class="row" style="gap: 10px; padding: 10px 8px; margin-top: 6px; border-top: 1px solid var(--line)"><span class="av" style="width: 34px; height: 34px; background: #ede9fe; color: #5b21b6">DF</span><span class="col grow"><b class="sm">Dilshan Fernando</b><span class="xs t3">dilshan@dpa.lk</span></span><span class="t3"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"></path></svg></span></a>
+</aside>
+
+<div class="main">
+<header class="top">
+<h1 class="h2" style="font-size: 18px">Staff & permissions</h1>
+<span class="grow"></span>
+<label class="search hide-m"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3"></path></svg><input type="search" placeholder="Search students, courses, batches…" aria-label="Search"><kbd>⌘K</kbd></label>
+<button class="icb" type="button" aria-label="Notifications"><svg class="i s20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"></path></svg><span style="position: absolute; top: 8px; right: 9px; width: 8px; height: 8px; border-radius: 50%; background: var(--red); border: 2px solid #fff"></span></button>
+<button class="btn btn-p" type="button"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>Create</button>
+</header>
+
+<div class="page">
+<div class="row sp wr up a1" style="gap: 16px">
+<div class="col" style="gap: 4px"><h2 class="h1">Staff &amp; permissions</h2><p class="t2">Give assistants, admins and markers only the access they need, and limit them to the batches they work with.</p></div>
+<button class="btn btn-p" type="button" onClick="{{openInv}}"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>Invite staff</button>
+</div>
+<section class="card up a2" style="overflow: hidden">
+<div class="cardh"><h3 class="h3">Team <span class="t3" style="font-weight: 500">· 6 people</span></h3><span class="xs t3">Seats: 6 of 10 on Pro</span></div>
+<div style="overflow-x: auto">
+<table class="t" style="min-width: 900px">
+<thead><tr><th scope="col" style="width: 26%">Name</th><th scope="col" style="width: 16%">Role</th><th scope="col" style="width: 28%">Batch access</th><th scope="col" style="width: 12%">Last active</th><th scope="col" style="width: 10%">Status</th><th scope="col" style="width: 8%"><br></th></tr></thead>
+<tbody>
+<tr><th scope="row" style="text-align: left; font-weight: 400"><span class="row" style="gap: 10px; color: var(--ink)"><span class="av" style="width: 34px; height: 34px; background: #ede9fe; color: #5b21b6">DF</span><span class="col"><b style="font-size: 14px">Dilshan Fernando</b><span class="xs t3">dilshan@dpa.lk</span></span></span></th><td><span class="tag t-v">Owner</span></td><td class="t2">All batches</td><td class="t3 sm">Now</td><td><span class="tag t-g"><span class="d"></span>Active</span></td><td><br></td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400"><span class="row" style="gap: 10px; color: var(--ink)"><span class="av" style="width: 34px; height: 34px; background: #e0e7ff; color: #3730a3">KA</span><span class="col"><b style="font-size: 14px">Kasun Abeysekara</b><span class="xs t3">kasun@dpa.lk</span></span></span></th><td><span class="tag t-b">Teacher</span></td><td><span class="tag t-n">O/L Science</span></td><td class="t3 sm">Yesterday</td><td><span class="tag t-g"><span class="d"></span>Active</span></td><td><button class="icb" type="button" aria-label="Edit Kasun"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM19 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM5 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"></path></svg></button></td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400"><span class="row" style="gap: 10px; color: var(--ink)"><span class="av" style="width: 34px; height: 34px; background: #ccfbf1; color: #115e59">IJ</span><span class="col"><b style="font-size: 14px">Ishara Jayasuriya</b><span class="xs t3">ishara@dpa.lk</span></span></span></th><td><span class="tag t-t">Teaching assistant</span></td><td><span class="row wr" style="gap: 4px"><span class="tag t-n">2027 Theory</span><span class="tag t-n">2026 Revision</span><span class="tag t-n">Paper class</span></span></td><td class="t3 sm">12 min ago</td><td><span class="tag t-g"><span class="d"></span>Active</span></td><td><button class="icb" type="button" aria-label="Edit Ishara"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM19 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM5 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"></path></svg></button></td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400"><span class="row" style="gap: 10px; color: var(--ink)"><span class="av" style="width: 34px; height: 34px; background: #fef3c7; color: #92400e">NP</span><span class="col"><b style="font-size: 14px">Nadeesha Peris</b><span class="xs t3">nadeesha@dpa.lk</span></span></span></th><td><span class="tag t-a">Class admin</span></td><td><span class="row wr" style="gap: 4px"><span class="tag t-n">2027 Theory</span><span class="tag t-n">2028 Theory</span></span></td><td class="t3 sm">1 hour ago</td><td><span class="tag t-g"><span class="d"></span>Active</span></td><td><button class="icb" type="button" aria-label="Edit Nadeesha"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM19 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM5 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"></path></svg></button></td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400"><span class="row" style="gap: 10px; color: var(--ink)"><span class="av" style="width: 34px; height: 34px; background: #fce7f3; color: #9d174d">RW</span><span class="col"><b style="font-size: 14px">Ruwan Weerasinghe</b><span class="xs t3">ruwan.w@gmail.com</span></span></span></th><td><span class="tag t-n">Marker</span></td><td><span class="tag t-n">Paper class</span></td><td class="t3 sm">3 days ago</td><td><span class="tag t-g"><span class="d"></span>Active</span></td><td><button class="icb" type="button" aria-label="Edit Ruwan"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM19 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM5 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"></path></svg></button></td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 400"><span class="row" style="gap: 10px; color: var(--ink)"><span class="av" style="width: 34px; height: 34px; background: #d1fae5; color: #065f46">CM</span><span class="col"><b style="font-size: 14px">Chathuri Mendis</b><span class="xs t3">accounts@dpa.lk</span></span></span></th><td><span class="tag t-g">Accountant</span></td><td class="t2">All batches · payments only</td><td class="t3 sm">—</td><td><span class="tag t-a">Invited</span></td><td><button class="btn btn-s sm" type="button">Resend</button></td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="card up a3" style="overflow: hidden">
+<div class="cardh"><div class="col"><h3 class="h3">Role permissions</h3><span class="xs t3">Click a box to change what a role can do. Owner always has full access.</span></div><span class="tag t-v">{{changes}}</span></div>
+<div style="overflow-x: auto">
+<table class="t" style="min-width: 900px">
+<thead><tr><th scope="col" style="width: 28%">Permission</th><th scope="col" style="width: 12%">Owner</th><th scope="col" style="width: 12%">Teacher</th><th scope="col" style="width: 12%">Assistant</th><th scope="col" style="width: 12%">Class admin</th><th scope="col" style="width: 12%">Marker</th><th scope="col" style="width: 12%">Accountant</th></tr></thead>
+<tbody>
+<sc-for list="{{perms}}" as="p" hint-placeholder-count="12">
+<tr><th scope="row" style="text-align: left; font-weight: 400; color: var(--ink)"><span class="col"><b style="font-size: 13.5px">{{p.label}}</b><span class="xs t3">{{p.desc}}</span></span></th>
+<sc-for list="{{p.cells}}" as="c" hint-placeholder-count="6"><td><button type="button" class="cb {{c.cls}}" aria-pressed="{{c.sel}}" aria-label="{{c.aria}}" onClick="{{c.toggle}}" style="padding: 0; cursor: {{c.cur}}; opacity: {{c.op}}"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg></button></td></sc-for>
+</tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+</section>
+
+<sc-if value="{{invOpen}}" hint-placeholder-val="{{ false }}">
+<div class="scrim" role="dialog" aria-modal="true" aria-label="Invite staff">
+<div class="modal">
+<div class="cardh" style="padding: 18px 22px"><div class="col"><h3 class="h2">Invite staff</h3><span class="xs t3">They’ll get an email and SMS to set a password.</span></div><button type="button" class="icb" aria-label="Close" onClick="{{closeInv}}"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"></path></svg></button></div>
+<div class="col" style="gap: 16px; padding: 20px 22px">
+<div class="g-m1" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px"><label class="field"><span class="flabel">Name</span><input class="inp" type="text" placeholder="Full name"></label><label class="field"><span class="flabel">Email or phone</span><input class="inp" type="text" placeholder="name@example.com"></label></div>
+<div class="field"><span class="flabel">Role</span><div class="row wr" style="gap: 6px"><sc-for list="{{roles}}" as="r" hint-placeholder-count="5"><button type="button" class="{{r.cls}}" aria-pressed="{{r.sel}}" onClick="{{r.pick}}">{{r.label}}</button></sc-for></div><span class="xs t3">{{roleHelp}}</span></div>
+<div class="field"><span class="flabel">Limit to batches</span><div class="row wr" style="gap: 6px"><sc-for list="{{scope}}" as="b" hint-placeholder-count="5"><button type="button" class="{{b.cls}}" aria-pressed="{{b.sel}}" onClick="{{b.pick}}">{{b.label}}</button></sc-for></div></div>
+<label class="row sp" style="gap: 12px; padding: 12px 14px; border-radius: 12px; background: var(--sunken)"><span class="col"><b class="sm">Require two-step sign-in</b><span class="xs t3">Recommended for anyone who can see payments</span></span><button type="button" class="tog on" role="switch" aria-checked="true" aria-label="Two-step sign-in"></button></label>
+</div>
+<div class="row" style="gap: 8px; justify-content: flex-end; padding: 14px 22px; border-top: 1px solid var(--line)"><button type="button" class="btn btn-s" onClick="{{closeInv}}">Cancel</button><button type="button" class="btn btn-p" onClick="{{closeInv}}"><svg class="i s15" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"></path></svg>Send invite</button></div>
+</div>
+</div>
+</sc-if>
+</div>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1500}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const st = this.state || {};
+    const roles = ['Owner', 'Teacher', 'Assistant', 'Class admin', 'Marker', 'Accountant'];
+    const P = [
+      ['Add & remove students', 'Create accounts, import CSV', [1, 1, 0, 1, 0, 0]],
+      ['Approve join requests', 'From class code or link', [1, 1, 1, 1, 0, 0]],
+      ['Assign students to batches & courses', 'Within their batches', [1, 1, 1, 1, 0, 0]],
+      ['Create & edit courses', 'Units, lessons, settings', [1, 1, 0, 0, 0, 0]],
+      ['Upload content', 'Videos, YouTube links, notes', [1, 1, 1, 0, 0, 0]],
+      ['Mark submissions', 'Papers, essays, assignments', [1, 1, 1, 0, 1, 0]],
+      ['Take attendance', 'Live and in-person classes', [1, 1, 1, 1, 0, 0]],
+      ['Run live classes', 'Start Zoom / Meet from Altrio LMS', [1, 1, 1, 0, 0, 0]],
+      ['View payments', 'Fees, receipts, reports', [1, 0, 0, 1, 0, 1]],
+      ['Record payments & refunds', 'Cash, bank transfer, card', [1, 0, 0, 0, 0, 1]],
+      ['Send announcements & SMS', 'Uses SMS credits', [1, 1, 0, 1, 0, 0]],
+      ['Manage staff & workspace', 'Invite staff, billing, settings', [1, 0, 0, 0, 0, 0]]
+    ];
+    const ov = st.ov || {};
+    let n = 0;
+    const perms = P.map(([label, desc, def], pi) => ({ label, desc, cells: def.map((d, ri) => {
+      const k = pi + '-' + ri; const v = k in ov ? ov[k] : !!d; if (k in ov && ov[k] !== !!d) n++;
+      const owner = ri === 0;
+      return { cls: v ? 'on' : '', sel: v ? 'true' : 'false', aria: roles[ri] + ': ' + label, cur: owner ? 'not-allowed' : 'pointer', op: owner ? '.55' : '1', toggle: () => { if (!owner) this.setState({ ov: { ...ov, [k]: !v } }); } };
+    }) }));
+    const role = st.role || 'Assistant';
+    const scope = st.scope || { '2027 Theory': true };
+    const help = { Teacher: 'Can teach and manage their batches, but not payments or staff.', Assistant: 'Can upload content, mark work, take attendance and run live classes.', 'Class admin': 'Handles students, attendance, announcements and fee records.', Marker: 'Only sees submissions to mark in their batches.', Accountant: 'Only sees and records payments.' };
+    return {
+      perms, changes: n ? n + ' unsaved change' + (n > 1 ? 's' : '') : 'Saved',
+      invOpen: !!st.inv, openInv: () => this.setState({ inv: true }), closeInv: () => this.setState({ inv: false }),
+      roles: ['Teacher', 'Assistant', 'Class admin', 'Marker', 'Accountant'].map((r) => ({ label: r, cls: 'chip' + (r === role ? ' on' : ''), sel: r === role ? 'true' : 'false', pick: () => this.setState({ role: r }) })), roleHelp: help[role],
+      scope: ['2027 Theory', '2026 Revision', '2028 Theory', 'O/L Science', 'Paper class'].map((b) => ({ label: b, cls: 'chip' + (scope[b] ? ' on' : ''), sel: scope[b] ? 'true' : 'false', pick: () => this.setState({ scope: { ...scope, [b]: !scope[b] } }) }))
+    };
+  }
+}
+
+</script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Altrio LMS — Teacher · Course builder</title>
+
+<link rel="stylesheet" href="./altrio.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<div class="kp app" style="min-height: 1100px; position: relative">
+<aside class="side" aria-label="Workspace navigation">
+<div style="padding: 4px 6px 12px"><span class="row ff" style="gap: 10px; font-size: 21px; font-weight: 700; letter-spacing: -.02em"><span style="width: 34px; height: 34px; border-radius: 10px; background: var(--brand); color: #fff; display: grid; place-items: center"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5zM12 6.5V19"></path></svg></span>Altrio<span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; padding: 3px 7px; border-radius: 6px; background: var(--brand-soft); color: var(--brand-ink); margin-left: -4px">LMS</span></span>
+</div>
+<button type="button" class="row" style="gap: 10px; padding: 10px; border-radius: 12px; border: 1px solid var(--line); background: var(--sunken); font: inherit; text-align: left; cursor: pointer; margin-bottom: 6px">
+<span style="width: 34px; height: 34px; border-radius: 9px; background: #1e1240; color: #c4b5fd; display: grid; place-items: center; font-weight: 700; font-family: Outfit">DP</span>
+<span class="col grow" style="min-width: 0"><b class="sm" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Dilshan Physics Academy</b><span class="xs t3">Owner · Pro plan</span></span><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9l4-4 4 4M8 15l4 4 4-4"></path></svg>
+</button>
+<nav class="col" aria-label="Main" style="gap: 2px">
+<p class="grp">Workspace</p>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg>Dashboard</a>
+<a class="navi" href="TStudents.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"></path></svg>Students<span class="cnt">412</span></a>
+<a class="navi" href="TBatches.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>Batches &amp; teams</a>
+<a class="navi on" href="TCourses.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5zM20 17v5H6.5A2.5 2.5 0 0 1 4 19.5"></path></svg>Courses</a>
+<a class="navi" href="TGrades.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>Assessments<span class="cnt">38</span></a>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM16.2 7.8a6 6 0 0 1 0 8.4M7.8 16.2a6 6 0 0 1 0-8.4M19 5a10 10 0 0 1 0 14M5 19A10 10 0 0 1 5 5"></path></svg>Live classes</a>
+<p class="grp">Manage</p>
+<a class="navi" href="TPayments.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3zM3 7l3-4h12l3 4M16 14h.01"></path></svg>Payments</a>
+<a class="navi" href="TStaff.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>Staff &amp; permissions</a>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11v3a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1zM16 8a5 5 0 0 1 0 8"></path></svg>Announcements</a>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg>Settings</a>
+</nav>
+<span class="grow"></span>
+<div class="col" style="gap: 10px; padding: 14px; border-radius: 14px; background: var(--brand-soft); margin-top: 16px">
+<div class="row sp xs"><b style="color: var(--brand-ink)">Storage</b><span class="t2">38.4 of 100 GB</span></div>
+<div class="bar"><span style="width: 38%"></span></div>
+<span class="xs t2">Videos use 31.2 GB</span>
+</div>
+<a href="Main.dc.html" class="row" style="gap: 10px; padding: 10px 8px; margin-top: 6px; border-top: 1px solid var(--line)"><span class="av" style="width: 34px; height: 34px; background: #ede9fe; color: #5b21b6">DF</span><span class="col grow"><b class="sm">Dilshan Fernando</b><span class="xs t3">dilshan@dpa.lk</span></span><span class="t3"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"></path></svg></span></a>
+</aside>
+
+<div class="main">
+<header class="top">
+<h1 class="h2" style="font-size: 18px">Course builder</h1>
+<span class="grow"></span>
+<label class="search hide-m"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3"></path></svg><input type="search" placeholder="Search students, courses, batches…" aria-label="Search"><kbd>⌘K</kbd></label>
+<button class="icb" type="button" aria-label="Notifications"><svg class="i s20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"></path></svg><span style="position: absolute; top: 8px; right: 9px; width: 8px; height: 8px; border-radius: 50%; background: var(--red); border: 2px solid #fff"></span></button>
+<button class="btn btn-p" type="button"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>Create</button>
+</header>
+
+<div class="page" style="gap: 20px">
+<div class="row sp wr up a1" style="gap: 16px">
+<div class="col" style="gap: 6px"><nav class="row sm t3" aria-label="Breadcrumb" style="gap: 6px"><a href="TCourses.dc.html" class="tb" style="font-weight: 600">Courses</a><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg><span>Current Electricity</span></nav><div class="row wr" style="gap: 10px"><h2 class="h1">Current Electricity</h2><span class="tag t-g"><span class="d"></span>Published</span><span class="tag t-n">Weekly drip · Thursdays</span></div></div>
+<div class="row wr" style="gap: 8px"><a class="btn btn-s" href="SCourse.dc.html"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"></path></svg>Preview as student</a><button class="btn btn-p" type="button" onClick="{{saveAll}}">{{saveLabel}}</button></div>
+</div>
+<div class="g-m1" style="display: grid; grid-template-columns: 320px minmax(0, 1fr) 280px; gap: 18px; align-items: start">
+<section class="card up a2" aria-label="Curriculum" style="overflow: hidden">
+<div class="cardh"><div class="col"><b class="h3">Curriculum</b><span class="xs t3">{{lessonCount}} lessons · 4 units</span></div><button class="icb" type="button" aria-label="Add unit" style="width: 32px; height: 32px"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></button></div>
+<div class="col" style="padding: 8px">
+<sc-for list="{{units}}" as="u" hint-placeholder-count="4">
+<div class="col" style="gap: 2px; margin-bottom: 6px">
+<div class="row sm" style="gap: 8px; padding: 8px 8px 6px"><b class="grow">{{u.title}}</b><span class="xs t3">{{u.count}}</span></div>
+<sc-for list="{{u.items}}" as="l" hint-placeholder-count="3">
+<button type="button" onClick="{{l.pick}}" aria-pressed="{{l.sel}}" class="row" style="gap: 8px; padding: 8px; border-radius: 9px; border: 0; background: {{l.bg}}; font: inherit; text-align: left; cursor: pointer; color: inherit; animation: {{l.anim}}">
+<span class="t3" style="cursor: grab"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5h.01M15 5h.01M9 12h.01M15 12h.01M9 19h.01M15 19h.01"></path></svg></span>
+<span style="width: 26px; height: 26px; border-radius: 7px; display: grid; place-items: center; flex: none; {{l.ic}}">{{l.icon}}</span>
+<span class="col grow" style="min-width: 0"><span class="sm" style="font-weight: {{l.fw}}; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{l.title}}</span><span class="xs t3">{{l.meta}}</span></span>
+<sc-if value="{{l.draft}}" hint-placeholder-val="{{ false }}"><span class="tag t-a">Draft</span></sc-if>
+</button>
+</sc-for>
+</div>
+</sc-for>
+<div style="position: relative; padding: 4px">
+<button class="btn btn-soft" type="button" onClick="{{toggleMenu}}" aria-expanded="{{menuSel}}" style="width: 100%"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>Add lesson to Unit 5.4</button>
+<sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}">
+<div class="card" role="menu" style="position: absolute; left: 4px; right: 4px; bottom: 50px; padding: 6px; box-shadow: var(--pop); z-index: 20; animation: kp-pop .25s both">
+<sc-for list="{{types}}" as="t" hint-placeholder-count="8"><button type="button" role="menuitem" onClick="{{t.add}}" class="row" style="gap: 10px; width: 100%; padding: 8px; border-radius: 8px; border: 0; background: transparent; font: inherit; text-align: left; cursor: pointer"><span style="width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center; {{t.ic}}">{{t.icon}}</span><span class="col"><b class="sm">{{t.label}}</b><span class="xs t3">{{t.desc}}</span></span></button></sc-for>
+</div>
+</sc-if>
+</div>
+</div>
+</section>
+
+<section class="card up a3" aria-label="Lesson editor">
+<div class="cardh"><div class="row" style="gap: 10px"><span style="width: 32px; height: 32px; border-radius: 9px; display: grid; place-items: center; {{cur.ic}}">{{cur.icon}}</span><div class="col"><b class="h3">{{cur.title}}</b><span class="xs t3">{{cur.typeLabel}} · {{cur.unit}}</span></div></div><button class="icb" type="button" aria-label="More"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM19 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM5 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"></path></svg></button></div>
+<div class="col" style="padding: 20px; gap: 18px">
+<label class="field"><span class="flabel">Lesson title</span><input class="inp" type="text" value="{{cur.title}}"></label>
+<sc-if value="{{cur.isYt}}" hint-placeholder-val="{{ true }}">
+<label class="field"><span class="flabel">YouTube link</span><span class="row" style="gap: 8px"><input class="inp" type="url" value="https://youtu.be/kH8f2R0bxLw"><button class="btn btn-s" type="button">Fetch</button></span></label>
+<div class="row" style="gap: 14px; padding: 12px; border-radius: 14px; border: 1px solid var(--line); background: var(--sunken)">
+<div style="width: 220px; aspect-ratio: 16/9; border-radius: 10px; background: #1e1240; position: relative; display: grid; place-items: center; flex: none"><span style="width: 44px; height: 30px; border-radius: 8px; background: #ff0033; color: #fff; display: grid; place-items: center"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true" style="fill: currentColor; stroke: none"><path d="M8 5v14l11-7z"></path></svg></span><span class="xs" style="position: absolute; right: 8px; bottom: 6px; background: rgba(0,0,0,.7); color: #fff; padding: 1px 5px; border-radius: 4px">24:18</span></div>
+<div class="col" style="gap: 6px"><b class="sm">Kirchhoff’s laws explained — worked examples</b><span class="xs t3">Dilshan Physics · Unlisted · 24 min</span><span class="row xs" style="gap: 6px; color: var(--green); font-weight: 600"><svg class="i s13" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>Students can watch inside Altrio LMS</span></div>
+</div>
+</sc-if>
+<sc-if value="{{cur.isVideo}}" hint-placeholder-val="{{ false }}">
+<div class="col" style="gap: 10px; padding: 18px; border-radius: 14px; border: 1.5px dashed var(--brand-line); background: var(--brand-soft); align-items: center; text-align: center"><span style="color: var(--brand)"><svg class="i s24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M5 21h14"></path></svg></span><b class="sm">Drop a video or click to upload</b><span class="xs t3">MP4 or MOV up to 4 GB. We make HD and data-saver versions and add a watermark with the student’s phone number.</span></div>
+</sc-if>
+<sc-if value="{{cur.isQuiz}}" hint-placeholder-val="{{ false }}">
+<div class="col" style="gap: 10px">
+<div class="row sp sm"><b>20 questions · 30 minutes · auto-marked</b><button class="btn btn-soft sm" type="button"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>From question bank</button></div>
+<div class="col" style="gap: 8px; padding: 14px; border-radius: 12px; border: 1px solid var(--line)"><span class="xs t3">Question 1 · MCQ · 1 mark</span><b class="sm">Three 6 Ω resistors are connected in parallel. What is the effective resistance?</b><div class="g-m1" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px"><span class="tag t-n" style="height: 30px">1) 18 Ω</span><span class="tag t-g" style="height: 30px">2) 2 Ω ✓</span><span class="tag t-n" style="height: 30px">3) 3 Ω</span><span class="tag t-n" style="height: 30px">4) 6 Ω</span></div></div>
+</div>
+</sc-if>
+<sc-if value="{{cur.isDoc}}" hint-placeholder-val="{{ false }}">
+<div class="row" style="gap: 12px; padding: 12px; border-radius: 12px; border: 1px solid var(--line)"><span style="width: 40px; height: 48px; border-radius: 6px; background: var(--red-bg); color: var(--red); display: grid; place-items: center; font-weight: 800; font-size: 11px">PDF</span><div class="col grow"><b class="sm">Unit 5.3 notes — Kirchhoff’s laws.pdf</b><span class="xs t3">2.4 MB · 14 pages · download disabled, view only</span></div><button class="btn btn-s sm" type="button">Replace</button></div>
+</sc-if>
+<label class="field"><span class="flabel">Notes for students</span><textarea class="inp" style="height: 92px; padding-top: 10px; resize: none">Watch the full video, then try the 5 practice questions below. Bring your answers to Thursday’s class.</textarea></label>
+<div class="col" style="gap: 8px"><span class="flabel">Attachments</span>
+<div class="row wr" style="gap: 8px"><span class="tag t-n" style="height: 32px; padding: 0 10px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h5"></path></svg>Practice questions.pdf</span><span class="tag t-n" style="height: 32px; padding: 0 10px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"></path></svg>PhET circuit simulator</span><button class="btn btn-g sm" type="button"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.4 11l-9.2 9.2a6 6 0 0 1-8.5-8.5l9.2-9.2a4 4 0 0 1 5.7 5.7l-9.2 9.2a2 2 0 0 1-2.8-2.8l8.5-8.5"></path></svg>Add file or link</button></div>
+</div>
+<div class="g-m1" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; padding-top: 16px; border-top: 1px solid var(--line)">
+<div class="field"><span class="flabel">Release</span><div class="seg" role="group" aria-label="Release"><sc-for list="{{release}}" as="r" hint-placeholder-count="3"><button type="button" class="{{r.cls}}" onClick="{{r.pick}}">{{r.label}}</button></sc-for></div><span class="xs t3">{{releaseHelp}}</span></div>
+<div class="col" style="gap: 10px">
+<label class="row sp sm" style="gap: 10px"><span>Student comments &amp; Q&amp;A</span><button type="button" class="tog {{qaCls}}" role="switch" aria-checked="{{qaSel}}" aria-label="Comments" onClick="{{toggleQa}}"></button></label>
+<label class="row sp sm" style="gap: 10px"><span>Must finish to unlock next lesson</span><button type="button" class="tog {{lockCls}}" role="switch" aria-checked="{{lockSel}}" aria-label="Lock next lesson" onClick="{{toggleLock}}"></button></label>
+</div>
+</div>
+</div>
+</section>
+
+<aside class="col up a4" style="gap: 14px">
+<section class="card col" style="padding: 16px; gap: 12px"><b class="h3">Who can access</b>
+<div class="row wr" style="gap: 6px"><span class="tag t-v">2027 A/L Theory</span><button class="btn btn-g sm" type="button" style="height: 22px; padding: 0 6px"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>Batch</button></div>
+<label class="row sp sm"><span>Also sell separately</span><button type="button" class="tog" role="switch" aria-checked="false" aria-label="Sell separately"></button></label>
+</section>
+<section class="card col" style="padding: 16px; gap: 10px"><b class="h3">Progress so far</b>
+<div class="row sp sm"><span class="t2">Avg. completion</span><b>61%</b></div><div class="bar"><span style="width: 61%"></span></div>
+<div class="row sp sm"><span class="t2">Avg. quiz score</span><b>76%</b></div><div class="bar"><span style="width: 76%; background: var(--teal)"></span></div>
+<div class="row sp sm"><span class="t2">Questions waiting</span><b>14</b></div>
+</section>
+<section class="card col" style="padding: 16px; gap: 10px"><b class="h3">Completion</b>
+<label class="row sp sm"><span>Certificate on completion</span><button type="button" class="tog on" role="switch" aria-checked="true" aria-label="Certificate"></button></label>
+<label class="row sp sm"><span>Pass mark for unit quizzes</span><b>60%</b></label>
+</section>
+</aside>
+</div>
+<sc-if value="{{toast}}" hint-placeholder-val="{{ false }}"><div class="row" style="position: absolute; right: 24px; bottom: 24px; gap: 10px; padding: 12px 16px; border-radius: 12px; background: var(--ink); color: #fff; box-shadow: var(--pop); animation: kp-pop .3s both; z-index: 60"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><b class="sm">{{toast}}</b></div></sc-if>
+</div>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1100}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const st = this.state || {};
+    const TY = {
+      video: { icon: '▶', ic: 'background: var(--brand-soft); color: var(--brand)', label: 'Video lesson', desc: 'Upload MP4, we stream it securely' },
+      yt: { icon: '▶', ic: 'background: var(--red-bg); color: var(--red)', label: 'YouTube video', desc: 'Paste a public or unlisted link' },
+      doc: { icon: '▤', ic: 'background: var(--blue-bg); color: var(--blue)', label: 'Notes / PDF', desc: 'View-only or downloadable' },
+      quiz: { icon: '✓', ic: 'background: var(--green-bg); color: var(--green)', label: 'Quiz / MCQ paper', desc: 'Auto-marked, timed, from the bank' },
+      assign: { icon: '✎', ic: 'background: var(--amber-bg); color: var(--amber)', label: 'Assignment', desc: 'Students upload answers to mark' },
+      live: { icon: '◉', ic: 'background: var(--teal-bg); color: var(--teal)', label: 'Live class', desc: 'Zoom, Meet or in-person, with attendance' },
+      text: { icon: '¶', ic: 'background: var(--sunken); color: var(--ink-2)', label: 'Text & images', desc: 'Write a lesson page' },
+      paper: { icon: '◳', ic: 'background: #fae8ff; color: #86198f', label: 'Past paper', desc: 'Upload paper + marking scheme' }
+    };
+    const base = [
+      ['Unit 5.1 · Charge & current', [['l1', 'What is electric current?', 'video', '18 min'], ['l2', 'Drift velocity derivation', 'yt', '22 min'], ['l3', 'Unit 5.1 notes', 'doc', '9 pages']]],
+      ['Unit 5.2 · Ohm’s law & resistance', [['l4', 'Ohm’s law and I–V graphs', 'video', '26 min'], ['l5', 'Resistivity practical', 'live', 'Thu 4:00 pm'], ['l6', 'Quiz: resistance', 'quiz', '15 questions']]],
+      ['Unit 5.3 · Kirchhoff’s laws', [['l7', 'Kirchhoff’s laws explained', 'yt', '24 min'], ['l8', 'Unit 5.3 notes', 'doc', '14 pages'], ['l9', 'Network problems', 'assign', 'Due Sun']]],
+      ['Unit 5.4 · Potentiometer & bridges', [['l10', 'Wheatstone bridge', 'video', 'Draft', true]]]
+    ];
+    const added = st.added || [];
+    const units = base.map(([t, items], ui) => [t, ui === 3 ? items.concat(added) : items]);
+    const selId = st.sel || 'l7';
+    let cur = null;
+    const out = units.map(([title, items]) => ({
+      title, count: items.length + (items.length === 1 ? ' lesson' : ' lessons'),
+      items: items.map(([id, t, type, meta, draft]) => { const T = TY[type]; const on = id === selId; const o = { id, title: t, type, meta, draft: !!draft, icon: T.icon, ic: T.ic, sel: on ? 'true' : 'false', bg: on ? 'var(--brand-soft)' : 'transparent', fw: on ? '700' : '500', anim: id.startsWith('n') ? 'kp-pop .35s both' : 'none', pick: () => this.setState({ sel: id }) };
+        if (on) cur = { ...o, typeLabel: T.label, unit: title.split(' · ')[0] }; return o; })
+    }));
+    cur = cur || { title: 'Kirchhoff’s laws explained', type: 'yt', icon: '▶', ic: TY.yt.ic, typeLabel: 'YouTube video', unit: 'Unit 5.3' };
+    cur.isYt = cur.type === 'yt'; cur.isVideo = cur.type === 'video' || cur.type === 'live' || cur.type === 'text'; cur.isQuiz = cur.type === 'quiz' || cur.type === 'paper'; cur.isDoc = cur.type === 'doc' || cur.type === 'assign';
+    const rel = st.rel || 'drip';
+    const relHelp = { now: 'Visible to students straight away.', drip: 'Opens on Thursday 17 December at 6:00 pm.', after: 'Opens when the student finishes the previous lesson.' };
+    return {
+      units: out, cur, lessonCount: out.reduce((s, u) => s + u.items.length, 0),
+      menuOpen: !!st.menu, menuSel: st.menu ? 'true' : 'false', toggleMenu: () => this.setState({ menu: !st.menu }),
+      types: Object.keys(TY).map((k) => ({ ...TY[k], add: () => { const id = 'n' + (added.length + 1); this.setState({ menu: false, sel: id, added: added.concat([[id, 'New ' + TY[k].label.toLowerCase(), k, 'Draft', true]]) }); } })),
+      release: [['now', 'Now'], ['drip', 'Scheduled'], ['after', 'After previous']].map(([id, label]) => ({ label, cls: id === rel ? 'on' : '', pick: () => this.setState({ rel: id }) })), releaseHelp: relHelp[rel],
+      qaCls: st.noQa ? '' : 'on', qaSel: st.noQa ? 'false' : 'true', toggleQa: () => this.setState({ noQa: !st.noQa }),
+      lockCls: st.lock ? 'on' : '', lockSel: st.lock ? 'true' : 'false', toggleLock: () => this.setState({ lock: !st.lock }),
+      saveLabel: st.saved ? 'Saved ✓' : 'Save changes', saveAll: () => { this.setState({ saved: true, toast: 'Changes saved · students see them now' }); setTimeout(() => this.setState({ saved: false, toast: '' }), 2000); }, toast: st.toast || ''
+    };
+  }
+}
+
+</script>
+</body>
+</html>

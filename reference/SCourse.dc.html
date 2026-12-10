@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Altrio LMS — Student · Course player</title>
+
+<link rel="stylesheet" href="./altrio.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<div class="kp app" style="min-height: 1300px; position: relative">
+<aside class="side" aria-label="Student navigation">
+<div style="padding: 4px 6px 12px"><span class="row ff" style="gap: 10px; font-size: 21px; font-weight: 700; letter-spacing: -.02em"><span style="width: 34px; height: 34px; border-radius: 10px; background: var(--brand); color: #fff; display: grid; place-items: center"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5zM12 6.5V19"></path></svg></span>Altrio<span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; padding: 3px 7px; border-radius: 6px; background: var(--brand-soft); color: var(--brand-ink); margin-left: -4px">LMS</span></span>
+</div>
+<button type="button" class="row" style="gap: 10px; padding: 10px; border-radius: 12px; border: 1px solid var(--line); background: var(--sunken); font: inherit; text-align: left; cursor: pointer; margin-bottom: 6px">
+<span style="width: 34px; height: 34px; border-radius: 9px; background: #1e1240; color: #c4b5fd; display: grid; place-items: center; font-weight: 700; font-family: Outfit">DP</span>
+<span class="col grow" style="min-width: 0"><b class="sm" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Dilshan Physics Academy</b><span class="xs t3">1 of 3 workspaces</span></span><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9l4-4 4 4M8 15l4 4 4-4"></path></svg>
+</button>
+<nav class="col" aria-label="Main" style="gap: 2px">
+<p class="grp">Learn</p>
+<a class="navi" href="SHome.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg>Home</a>
+<a class="navi on" href="SCourse.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5zM20 17v5H6.5A2.5 2.5 0 0 1 4 19.5"></path></svg>My courses<span class="cnt">4</span></a>
+<a class="navi" href="SQuiz.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>Assignments<span class="cnt">3</span></a>
+<a class="navi" href="SHome.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM16.2 7.8a6 6 0 0 1 0 8.4M7.8 16.2a6 6 0 0 1 0-8.4M19 5a10 10 0 0 1 0 14M5 19A10 10 0 0 1 5 5"></path></svg>Live classes</a>
+<a class="navi" href="SJoin.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM16.2 7.8l-2.1 6.4-6.4 2.1 2.1-6.4z"></path></svg>Join &amp; enroll</a>
+<p class="grp">Account</p>
+<a class="navi" href="SHome.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3zM3 7l3-4h12l3 4M16 14h.01"></path></svg>My fees</a>
+<a class="navi" href="SHome.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM8.2 13.9L7 23l5-3 5 3-1.2-9.1"></path></svg>Certificates</a>
+<a class="navi" href="SHome.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg>Settings</a>
+</nav>
+<span class="grow"></span>
+<div class="col" style="gap: 8px; padding: 14px; border-radius: 14px; background: #1e1240; color: #fff; margin-top: 16px">
+<span class="row sm" style="gap: 8px; color: #fcd34d"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22c4 0 7-2.7 7-7 0-4-3-6-4-9-1.5 2-2 3-3 3-1 0-1.5-2-1.5-4C7 7 5 10 5 15c0 4.3 3 7 7 7z"></path></svg><b>12-day streak</b></span>
+<span class="xs" style="color: #cfc6ee">Study today to keep it going.</span>
+</div>
+<a href="Main.dc.html" class="row" style="gap: 10px; padding: 10px 8px; margin-top: 6px; border-top: 1px solid var(--line)"><span class="av" style="width: 34px; height: 34px; background: #fce7f3; color: #9d174d">SS</span><span class="col grow"><b class="sm">Sanduni Silva</b><span class="xs t3">2027 A/L · Physical Science</span></span><span class="t3"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"></path></svg></span></a>
+</aside>
+
+<div class="main">
+<header class="top">
+<h1 class="h2" style="font-size: 18px">Course</h1>
+<span class="grow"></span>
+<label class="search hide-m"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3"></path></svg><input type="search" placeholder="Search lessons, notes, questions…" aria-label="Search"><kbd>⌘K</kbd></label>
+<button class="icb" type="button" aria-label="Notifications"><svg class="i s20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"></path></svg><span style="position: absolute; top: 8px; right: 9px; width: 8px; height: 8px; border-radius: 50%; background: var(--red); border: 2px solid #fff"></span></button>
+<a class="btn btn-soft" href="SJoin.dc.html"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 2l-2 2m-7.6 7.6a5.5 5.5 0 1 1-7.8 7.8 5.5 5.5 0 0 1 7.8-7.8zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"></path></svg>Join with code</a>
+</header>
+
+<div class="page" style="gap: 18px">
+<div class="row sp wr up a1" style="gap: 12px">
+<div class="col" style="gap: 2px"><span class="xs t3">Dilshan Physics Academy · 2027 A/L Theory</span><h2 class="h1">Current Electricity</h2></div>
+<div class="row" style="gap: 12px"><div class="col" style="gap: 4px; width: 200px"><div class="row sp xs"><span class="t2">Course progress</span><b>{{pct}}</b></div><div class="bar"><span style="width: {{pct}}"></span></div></div><button class="btn btn-s sm" type="button"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM8.2 13.9L7 23l5-3 5 3-1.2-9.1"></path></svg>Certificate at 100%</button></div>
+</div>
+<div class="g-m1" style="display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 20px; align-items: start">
+<div class="col" style="gap: 16px">
+<sc-if value="{{isVideo}}" hint-placeholder-val="{{ true }}">
+<div class="up a2" style="aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; position: relative; background: radial-gradient(circle at 30% 40%, #3b2a75, #120a2b 70%)">
+<svg viewBox="0 0 640 360" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0"><g stroke="#e9e3ff" stroke-width="2.5" fill="none" opacity=".85"><path d="M160 110h140v-30M300 80h40M340 80v30h140v140H160V110"/><path d="M320 110v140"/><rect x="200" y="98" width="50" height="24" rx="3"/><rect x="390" y="98" width="50" height="24" rx="3"/><rect x="308" y="160" width="24" height="50" rx="3"/><path d="M150 170v40M170 180v20"/></g><g fill="#c4b5fd" font-family="Outfit" font-size="15"><text x="210" y="90">2 Ω</text><text x="400" y="90">3 Ω</text><text x="340" y="190">4 Ω</text><text x="120" y="195">12 V</text></g><g fill="#fbbf24" font-family="Segoe Print, cursive" font-size="17"><text x="470" y="300">ΣV = 0 around a loop</text><text x="60" y="300">I₁ → </text></g></svg>
+<div class="row" style="position: absolute; left: 0; right: 0; bottom: 0; padding: 14px 18px; gap: 12px; background: linear-gradient(transparent, rgba(0,0,0,.65)); color: #fff">
+<button type="button" class="icb" aria-label="{{playLabel}}" onClick="{{togglePlay}}" style="background: #fff; color: var(--deep); border: 0; width: 40px; height: 40px; border-radius: 99px"><sc-if value="{{playing}}" hint-placeholder-val="{{ false }}"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="8.5" y="1" width="3.5" height="12" rx="1" fill="currentColor"/></svg></sc-if><sc-if value="{{paused}}" hint-placeholder-val="{{ true }}"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true" style="fill: currentColor; stroke: none"><path d="M8 5v14l11-7z"></path></svg></sc-if></button>
+<span class="xs num">14:20</span><div class="grow" style="height: 5px; border-radius: 9px; background: rgba(255,255,255,.25); position: relative"><span style="position: absolute; inset: 0 62% 0 0; background: var(--brand-2); border-radius: 9px"></span><sc-for list="{{marks}}" as="m" hint-placeholder-count="3"><span title="{{m.t}}" style="position: absolute; top: -3px; left: {{m.x}}; width: 3px; height: 11px; border-radius: 2px; background: #fbbf24"></span></sc-for></div><span class="xs num">38:05</span>
+<span class="tag" style="background: rgba(255,255,255,.15); color: #fff">1.25×</span><span class="tag" style="background: rgba(255,255,255,.15); color: #fff">720p</span>
+</div>
+<span class="tag" style="position: absolute; top: 14px; left: 14px; background: rgba(0,0,0,.45); color: #fff">Watermarked · sanduni · DPA-27-0142</span>
+</div>
+</sc-if>
+<sc-if value="{{isYt}}" hint-placeholder-val="{{ false }}">
+<div class="up" style="aspect-ratio: 16 / 9; border-radius: 16px; background: #0f0f0f; display: grid; place-items: center; color: #fff; position: relative"><div class="col" style="align-items: center; gap: 10px"><span style="width: 68px; height: 48px; border-radius: 12px; background: #ff0033; display: grid; place-items: center"><svg class="i s22" viewBox="0 0 24 24" aria-hidden="true" style="fill: currentColor; stroke: none"><path d="M8 5v14l11-7z"></path></svg></span><b>Ohm’s law experiment demo</b><span class="xs" style="color: #aaa">YouTube · plays inside Altrio LMS · 9:12</span></div></div>
+</sc-if>
+<sc-if value="{{isDoc}}" hint-placeholder-val="{{ false }}">
+<div class="card up" style="padding: 0; overflow: hidden"><div class="row sp" style="padding: 12px 16px; border-bottom: 1px solid var(--line)"><b class="sm"><svg class="i s15" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h5"></path></svg> Kirchhoff notes.pdf · page 3 of 8</b><button class="btn btn-s sm" type="button"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path></svg>Download</button></div><div style="height: 380px; background: var(--sunken); padding: 24px; display: grid; place-items: center"><div class="col" style="width: 300px; height: 330px; background: #fff; border-radius: 6px; box-shadow: 0 6px 20px rgba(30,18,64,.1); padding: 26px; gap: 10px"><b class="ff">2.3 Kirchhoff’s second law</b><span style="height: 7px; border-radius: 4px; background: var(--line)"></span><span style="height: 7px; width: 85%; border-radius: 4px; background: var(--line)"></span><span style="height: 7px; width: 92%; border-radius: 4px; background: var(--line)"></span><span style="height: 70px; border-radius: 8px; background: var(--brand-soft); margin: 6px 0"></span><span style="height: 7px; border-radius: 4px; background: var(--line)"></span><span style="height: 7px; width: 70%; border-radius: 4px; background: var(--line)"></span></div></div></div>
+</sc-if>
+<div class="row sp wr up a2" style="gap: 12px">
+<div class="col" style="gap: 2px"><h3 class="h2">{{cur.title}}</h3><span class="sm t3">{{cur.sub}}</span></div>
+<div class="row" style="gap: 8px"><button class="btn btn-s" type="button"><svg class="i s15" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg>Previous</button><button class="btn btn-p" type="button" onClick="{{markDone}}"><svg class="i s15" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>{{doneLabel}}</button></div>
+</div>
+<section class="card up a3">
+<div class="row" style="gap: 4px; padding: 8px 12px 0; border-bottom: 1px solid var(--line)"><sc-for list="{{tabs}}" as="t" hint-placeholder-count="4"><button type="button" onClick="{{t.pick}}" style="padding: 10px 14px; border: 0; background: none; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; color: {{t.fg}}; box-shadow: inset 0 -2px 0 {{t.bd}}">{{t.label}}</button></sc-for></div>
+<sc-if value="{{tabQa}}" hint-placeholder-val="{{ true }}"><div class="col" style="padding: 18px 20px; gap: 16px">
+<div class="row" style="gap: 10px"><span class="av" style="width: 32px; height: 32px; background: #fce7f3; color: #9d174d">SS</span><input class="inp grow" placeholder="Ask about this lesson. Add a timestamp like 12:40" aria-label="Ask a question"><button class="btn btn-p" type="button">Ask</button></div>
+<div class="row" style="gap: 12px; align-items: flex-start"><span class="av" style="width: 32px; height: 32px; background: #dbeafe; color: #1e3a8a">KR</span><div class="col grow" style="gap: 6px"><span class="sm"><b>Kavindu R.</b> <span class="t3">· at 12:40 · 2h ago</span></span><span class="sm t2">Why is the 4 Ω current (I₁ − I₂) and not (I₂ − I₁)? Does the direction I pick matter?</span>
+<div class="row" style="gap: 10px; align-items: flex-start; padding: 12px; border-radius: 12px; background: var(--brand-soft); margin-top: 4px"><span class="av" style="width: 28px; height: 28px; background: var(--brand); color: #fff">IJ</span><div class="col" style="gap: 3px"><span class="sm"><b>Ishara Jayasuriya</b> <span class="tag t-v">Teaching assistant</span></span><span class="sm t2">It doesn’t matter. Pick any direction; if the answer comes out negative, the real current flows the other way.</span></div></div>
+</div><span class="xs t3">▲ 14</span></div>
+</div></sc-if>
+<sc-if value="{{tabNotes}}" hint-placeholder-val="{{ false }}"><div class="col" style="padding: 18px 20px; gap: 10px">
+<div class="row" style="gap: 10px; padding: 10px 12px; border-radius: 10px; background: var(--sunken)"><span class="tag t-v">06:15</span><span class="sm">Junction rule = conservation of charge</span></div>
+<div class="row" style="gap: 10px; padding: 10px 12px; border-radius: 10px; background: var(--sunken)"><span class="tag t-v">11:02</span><span class="sm">Loop rule: going across a resistor with the current is −IR</span></div>
+<textarea class="inp" placeholder="Write a note at 14:20…" style="height: 70px; padding-top: 8px; resize: none" aria-label="New note"></textarea>
+</div></sc-if>
+<sc-if value="{{tabRes}}" hint-placeholder-val="{{ false }}"><div class="col" style="padding: 12px 20px 18px">
+<div class="row" style="gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line)"><span class="tag t-r">PDF</span><span class="sm grow">Kirchhoff notes.pdf · 2.4 MB</span><button class="btn btn-g sm" type="button"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path></svg></button></div>
+<div class="row" style="gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line)"><span class="tag t-b">Link</span><span class="sm grow">PhET circuit simulator</span><button class="btn btn-g sm" type="button"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></button></div>
+<div class="row" style="gap: 12px; padding: 12px 0"><span class="tag t-a">Sheet</span><span class="sm grow">Exercise 2.3 · 12 problems with answers</span><button class="btn btn-g sm" type="button"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path></svg></button></div>
+</div></sc-if>
+<sc-if value="{{tabEx}}" hint-placeholder-val="{{ false }}"><div class="col" style="padding: 18px 20px; gap: 12px">
+<b class="sm">Quick check · after this lesson</b>
+<span class="sm t2">In a loop, the sum of the potential differences is equal to…</span>
+<div class="col" style="gap: 8px"><sc-for list="{{opts}}" as="o" hint-placeholder-count="4"><button type="button" onClick="{{o.pick}}" class="row" style="gap: 10px; padding: 12px 14px; border-radius: 12px; border: 1.5px solid {{o.bd}}; background: {{o.bg}}; font: inherit; font-size: 14px; text-align: left; cursor: pointer; color: var(--ink)"><b style="width: 22px">{{o.k}}</b>{{o.t}}</button></sc-for></div>
+<sc-if value="{{answered}}" hint-placeholder-val="{{ false }}"><span class="sm" style="color: {{fbC}}; font-weight: 600">{{fb}}</span></sc-if>
+</div></sc-if>
+</section>
+</div>
+<aside class="card up a2" style="overflow: hidden">
+<div class="cardh"><h3 class="h3">Course content</h3><span class="xs t3">27 of 42 done</span></div>
+<div class="col" style="padding: 6px 8px 10px">
+<sc-for list="{{units}}" as="u" hint-placeholder-count="3"><div class="col">
+<div class="row sp" style="padding: 12px 10px 6px"><b class="xs t3" style="text-transform: uppercase; letter-spacing: .06em">{{u.name}}</b><span class="xs t3">{{u.prog}}</span></div>
+<sc-for list="{{u.items}}" as="l" hint-placeholder-count="4"><button type="button" onClick="{{l.pick}}" class="row" style="gap: 10px; padding: 9px 10px; border-radius: 10px; border: 0; background: {{l.bg}}; font: inherit; text-align: left; cursor: {{l.cur}}; color: inherit; opacity: {{l.op}}">
+<span style="width: 22px; height: 22px; border-radius: 99px; display: grid; place-items: center; flex: none; background: {{l.dotBg}}; color: {{l.dotFg}}; border: 1.5px solid {{l.dotBd}}">
+<sc-if value="{{l.done}}" hint-placeholder-val="{{ false }}"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg></sc-if><sc-if value="{{l.locked}}" hint-placeholder-val="{{ false }}"><svg class="i s11" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"></path></svg></sc-if>
+</span>
+<span class="col grow"><span class="sm" style="font-weight: {{l.fw}}">{{l.title}}</span><span class="xs t3">{{l.meta}}</span></span>
+</button></sc-for>
+</div></sc-for>
+</div>
+</aside>
+</div>
+</div>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1300}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const st = this.state || {};
+    const cur = st.cur ?? 'u2l2';
+    const done = st.done || {};
+    const tab = st.tab ?? 0;
+    const U = [
+      { name: 'Unit 1 · Basics', items: [
+        { id: 'u1l1', title: 'Charge, current and drift velocity', meta: 'Video · 32 min', type: 'video', d: 1 },
+        { id: 'u1l2', title: 'Ohm’s law experiment demo', meta: 'YouTube · 9 min', type: 'yt', d: 1 },
+        { id: 'u1l3', title: 'Resistance & resistivity quiz', meta: 'Quiz · 20 MCQ', type: 'quiz', d: 0 }
+      ] },
+      { name: 'Unit 2 · Kirchhoff’s laws', items: [
+        { id: 'u2l1', title: 'Kirchhoff’s laws, part 1', meta: 'Video · 41 min', type: 'video', d: 1 },
+        { id: 'u2l2', title: 'Kirchhoff’s laws, part 2', meta: 'Video · 38 min', type: 'video', d: 0 },
+        { id: 'u2l3', title: 'Kirchhoff notes', meta: 'PDF · 8 pages', type: 'doc', d: 0 },
+        { id: 'u2l4', title: 'Structured questions', meta: 'Assignment · due Fri', type: 'assign', d: 0, lock: 1 }
+      ] },
+      { name: 'Unit 3 · Potentiometer', items: [
+        { id: 'u3l1', title: 'Potentiometer principle', meta: 'Opens 17 Dec', type: 'video', d: 0, lock: 1 },
+        { id: 'u3l2', title: 'Comparing EMFs', meta: 'Opens 17 Dec', type: 'video', d: 0, lock: 1 }
+      ] }
+    ];
+    const all = U.flatMap((u) => u.items);
+    const c = all.find((l) => l.id === cur) || all[4];
+    const isDone = (l) => l.d === 1 || !!done[l.id];
+    const nDone = 26 + all.filter((l) => l.d !== 1 && done[l.id]).length + 1;
+    const T = ['Q&A', 'My notes', 'Resources', 'Exercise'];
+    const O = [['A', 'the sum of the EMFs in the loop'], ['B', 'zero only when there is one cell'], ['C', 'the current times the total resistance'], ['D', 'the power dissipated']];
+    const ans = st.ans;
+    return {
+      pct: Math.round(nDone / 42 * 100) + '%',
+      isVideo: c.type === 'video', isYt: c.type === 'yt', isDoc: c.type === 'doc' || c.type === 'quiz' || c.type === 'assign',
+      playing: !!st.play, paused: !st.play, playLabel: st.play ? 'Pause' : 'Play', togglePlay: () => this.setState({ play: !st.play }),
+      marks: [{ x: '16%', t: 'Junction rule' }, { x: '29%', t: 'Loop rule' }, { x: '55%', t: 'Worked example' }],
+      cur: { title: c.title, sub: c.meta + ' · Unit ' + c.id[1] },
+      doneLabel: isDone(c) ? 'Completed' : 'Mark complete',
+      markDone: () => this.setState({ done: { ...done, [c.id]: true } }),
+      tabs: T.map((l, i) => ({ label: l, fg: i === tab ? 'var(--brand-ink)' : 'var(--ink-3)', bd: i === tab ? 'var(--brand)' : 'transparent', pick: () => this.setState({ tab: i }) })),
+      tabQa: tab === 0, tabNotes: tab === 1, tabRes: tab === 2, tabEx: tab === 3,
+      opts: O.map(([k, t]) => { const chosen = ans === k; const right = k === 'A'; const show = ans != null;
+        return { k, t, bd: show && right ? 'var(--green)' : chosen ? 'var(--red)' : 'var(--line-2)', bg: show && right ? 'var(--green-bg)' : chosen ? 'var(--red-bg)' : 'var(--surface)', pick: () => this.setState({ ans: k }) }; }),
+      answered: ans != null, fb: ans === 'A' ? 'Correct. Energy is conserved around any closed loop.' : 'Not quite. Around a closed loop, the IR drops add up to the total EMF.', fbC: ans === 'A' ? 'var(--green)' : 'var(--red)',
+      units: U.map((u) => ({ name: u.name, prog: u.items.filter(isDone).length + '/' + u.items.length, items: u.items.map((l) => { const on = l.id === c.id; const dn = isDone(l); return {
+        title: l.title, meta: l.meta, done: dn && !l.lock, locked: !!l.lock, fw: on ? 700 : 500, bg: on ? 'var(--brand-soft)' : 'transparent', op: l.lock ? 0.55 : 1, cur: l.lock ? 'default' : 'pointer',
+        dotBg: dn ? 'var(--brand)' : 'transparent', dotFg: dn ? '#fff' : 'var(--ink-4)', dotBd: dn ? 'var(--brand)' : on ? 'var(--brand)' : 'var(--line-2)',
+        pick: () => { if (!l.lock) this.setState({ cur: l.id, play: false }); }
+      }; }) }))
+    };
+  }
+}
+
+</script>
+</body>
+</html>

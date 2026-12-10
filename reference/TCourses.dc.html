@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Altrio LMS — Teacher · Courses</title>
+
+<link rel="stylesheet" href="./altrio.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<div class="kp app" style="min-height: 1000px; position: relative">
+<aside class="side" aria-label="Workspace navigation">
+<div style="padding: 4px 6px 12px"><span class="row ff" style="gap: 10px; font-size: 21px; font-weight: 700; letter-spacing: -.02em"><span style="width: 34px; height: 34px; border-radius: 10px; background: var(--brand); color: #fff; display: grid; place-items: center"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5zM12 6.5V19"></path></svg></span>Altrio<span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; padding: 3px 7px; border-radius: 6px; background: var(--brand-soft); color: var(--brand-ink); margin-left: -4px">LMS</span></span>
+</div>
+<button type="button" class="row" style="gap: 10px; padding: 10px; border-radius: 12px; border: 1px solid var(--line); background: var(--sunken); font: inherit; text-align: left; cursor: pointer; margin-bottom: 6px">
+<span style="width: 34px; height: 34px; border-radius: 9px; background: #1e1240; color: #c4b5fd; display: grid; place-items: center; font-weight: 700; font-family: Outfit">DP</span>
+<span class="col grow" style="min-width: 0"><b class="sm" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Dilshan Physics Academy</b><span class="xs t3">Owner · Pro plan</span></span><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9l4-4 4 4M8 15l4 4 4-4"></path></svg>
+</button>
+<nav class="col" aria-label="Main" style="gap: 2px">
+<p class="grp">Workspace</p>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg>Dashboard</a>
+<a class="navi" href="TStudents.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"></path></svg>Students<span class="cnt">412</span></a>
+<a class="navi" href="TBatches.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>Batches &amp; teams</a>
+<a class="navi on" href="TCourses.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5zM20 17v5H6.5A2.5 2.5 0 0 1 4 19.5"></path></svg>Courses</a>
+<a class="navi" href="TGrades.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>Assessments<span class="cnt">38</span></a>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM16.2 7.8a6 6 0 0 1 0 8.4M7.8 16.2a6 6 0 0 1 0-8.4M19 5a10 10 0 0 1 0 14M5 19A10 10 0 0 1 5 5"></path></svg>Live classes</a>
+<p class="grp">Manage</p>
+<a class="navi" href="TPayments.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3zM3 7l3-4h12l3 4M16 14h.01"></path></svg>Payments</a>
+<a class="navi" href="TStaff.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>Staff &amp; permissions</a>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11v3a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1zM16 8a5 5 0 0 1 0 8"></path></svg>Announcements</a>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg>Settings</a>
+</nav>
+<span class="grow"></span>
+<div class="col" style="gap: 10px; padding: 14px; border-radius: 14px; background: var(--brand-soft); margin-top: 16px">
+<div class="row sp xs"><b style="color: var(--brand-ink)">Storage</b><span class="t2">38.4 of 100 GB</span></div>
+<div class="bar"><span style="width: 38%"></span></div>
+<span class="xs t2">Videos use 31.2 GB</span>
+</div>
+<a href="Main.dc.html" class="row" style="gap: 10px; padding: 10px 8px; margin-top: 6px; border-top: 1px solid var(--line)"><span class="av" style="width: 34px; height: 34px; background: #ede9fe; color: #5b21b6">DF</span><span class="col grow"><b class="sm">Dilshan Fernando</b><span class="xs t3">dilshan@dpa.lk</span></span><span class="t3"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"></path></svg></span></a>
+</aside>
+
+<div class="main">
+<header class="top">
+<h1 class="h2" style="font-size: 18px">Courses</h1>
+<span class="grow"></span>
+<label class="search hide-m"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3"></path></svg><input type="search" placeholder="Search students, courses, batches…" aria-label="Search"><kbd>⌘K</kbd></label>
+<button class="icb" type="button" aria-label="Notifications"><svg class="i s20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"></path></svg><span style="position: absolute; top: 8px; right: 9px; width: 8px; height: 8px; border-radius: 50%; background: var(--red); border: 2px solid #fff"></span></button>
+<button class="btn btn-p" type="button"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>Create</button>
+</header>
+
+<div class="page">
+<div class="row sp wr up a1" style="gap: 16px">
+<div class="col" style="gap: 4px"><h2 class="h1">Courses</h2><p class="t2">Build once, then add a course to any batch or sell it on its own.</p></div>
+<a class="btn btn-p" href="TBuilder.dc.html"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>New course</a>
+</div>
+<div class="g-m1 up a2" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px">
+<div class="card row" style="padding: 16px; gap: 12px"><span style="width: 40px; height: 40px; border-radius: 11px; background: var(--brand-soft); color: var(--brand); display: grid; place-items: center"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7l-7 5 7 5zM1 5h15v14H1z"></path></svg></span><div class="col"><b class="ff" style="font-size: 20px">214</b><span class="xs t3">videos · 31.2 GB</span></div></div>
+<div class="card row" style="padding: 16px; gap: 12px"><span style="width: 40px; height: 40px; border-radius: 11px; background: var(--red-bg); color: var(--red); display: grid; place-items: center"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M22.5 6.4a2.8 2.8 0 0 0-2-2C18.9 4 12 4 12 4s-6.9 0-8.5.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1 12a29 29 0 0 0 .5 5.6 2.8 2.8 0 0 0 2 2C5.1 20 12 20 12 20s6.9 0 8.5-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 23 12a29 29 0 0 0-.5-5.6zM9.8 15.5V8.5l5.7 3.5z"></path></svg></span><div class="col"><b class="ff" style="font-size: 20px">96</b><span class="xs t3">YouTube links</span></div></div>
+<div class="card row" style="padding: 16px; gap: 12px"><span style="width: 40px; height: 40px; border-radius: 11px; background: var(--blue-bg); color: var(--blue); display: grid; place-items: center"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h5"></path></svg></span><div class="col"><b class="ff" style="font-size: 20px">380</b><span class="xs t3">notes &amp; PDFs</span></div></div>
+<div class="card row" style="padding: 16px; gap: 12px"><span style="width: 40px; height: 40px; border-radius: 11px; background: var(--green-bg); color: var(--green); display: grid; place-items: center"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg></span><div class="col"><b class="ff" style="font-size: 20px">1,240</b><span class="xs t3">questions in the bank</span></div></div>
+</div>
+<div class="row sp wr up a3" style="gap: 10px">
+<div class="row wr" style="gap: 6px"><sc-for list="{{filters}}" as="f" hint-placeholder-count="4"><button type="button" class="{{f.cls}}" aria-pressed="{{f.sel}}" onClick="{{f.pick}}">{{f.label}} <span style="opacity: .6">{{f.n}}</span></button></sc-for></div>
+<label class="search" style="max-width: 260px; height: 34px"><svg class="i s15" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3"></path></svg><input type="search" placeholder="Search courses" aria-label="Search courses"></label>
+</div>
+<div class="g-m1" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px">
+<sc-for list="{{list}}" as="c" hint-placeholder-count="8">
+<a href="TBuilder.dc.html" class="card lift up" style="overflow: hidden; display: flex; flex-direction: column; animation-delay: {{c.d}}">
+<div style="height: 120px; position: relative; background: {{c.bg}}; color: {{c.fg}}; padding: 14px; display: flex; flex-direction: column; justify-content: space-between">
+<div class="row sp"><span class="tag" style="background: rgba(255,255,255,.2); color: inherit">{{c.level}}</span><span class="tag {{c.scls}}">{{c.status}}</span></div>
+<b class="ff" style="font-size: 30px; line-height: 1; opacity: .9">{{c.glyph}}</b>
+</div>
+<div class="col" style="padding: 14px 16px 16px; gap: 10px">
+<b class="h3">{{c.name}}</b>
+<div class="row wr xs t3" style="gap: 10px"><span class="row" style="gap: 4px"><svg class="i s13" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM10 8.5v7l6-3.5z"></path></svg>{{c.lessons}}</span><span class="row" style="gap: 4px"><svg class="i s13" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"></path></svg>{{c.students}}</span></div>
+<div class="row wr" style="gap: 4px"><sc-for list="{{c.in}}" as="b" hint-placeholder-count="2"><span class="tag t-n">{{b}}</span></sc-for></div>
+<div class="row sp xs" style="padding-top: 10px; border-top: 1px solid var(--line)"><span class="t3">{{c.access}}</span><b>{{c.price}}</b></div>
+</div>
+</a>
+</sc-for>
+</div>
+</div>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const st = this.state || {};
+    const f = st.f || 'all';
+    const C = [
+      { name: 'Mechanics Masterclass', level: 'A/L', glyph: 'F = ma', bg: '#5b21b6', fg: '#ede9fe', status: 'Published', lessons: '42 lessons', students: '236 students', in: ['2027 Theory', '2028 Theory'], access: 'Batches + sold separately', price: 'LKR 6,000' },
+      { name: 'Current Electricity', level: 'A/L', glyph: 'V = IR', bg: '#1e1240', fg: '#c4b5fd', status: 'Published', lessons: '28 lessons · weekly drip', students: '142 students', in: ['2027 Theory'], access: 'Batch members', price: 'Included' },
+      { name: 'Waves & Oscillations', level: 'A/L', glyph: 'λ', bg: '#0f766e', fg: '#ccfbf1', status: 'Draft', lessons: '11 of 18 ready', students: 'Not live', in: ['2027 Theory'], access: 'Batch members', price: 'Included' },
+      { name: 'Past papers 2015–2025', level: 'Revision', glyph: '15–25', bg: '#1d4ed8', fg: '#dbeafe', status: 'Published', lessons: '11 papers · 550 MCQs', students: '96 students', in: ['2026 Revision'], access: 'Batch members', price: 'Included' },
+      { name: 'Measurements & Units', level: 'A/L', glyph: 'SI', bg: '#a15c07', fg: '#fef3c7', status: 'Published', lessons: '9 lessons', students: '58 students', in: ['2028 Theory'], access: 'Free preview', price: 'Free' },
+      { name: 'O/L Science — Physics units', level: 'O/L', glyph: 'g', bg: '#be123c', fg: '#ffe4e6', status: 'Published', lessons: '24 lessons', students: '74 students', in: ['O/L Grade 11'], access: 'Batch members', price: 'Included' },
+      { name: 'Weekly papers 1–30', level: 'Paper class', glyph: 'P14', bg: '#3f3f46', fg: '#f4f4f5', status: 'Published', lessons: '14 of 30 papers', students: '30 students', in: ['Paper class'], access: 'Batch members', price: 'Included' },
+      { name: 'Olympiad problem sets', level: 'Team', glyph: '∮', bg: '#2d1b5e', fg: '#e9d5ff', status: 'Private', lessons: '8 sets', students: '12 students', in: ['Olympiad team'], access: 'Invite only', price: 'Free' }
+    ];
+    const scls = { Published: 't-g', Draft: 't-a', Private: 't-n' };
+    const defs = [['all', 'All', 8], ['Published', 'Published', 6], ['Draft', 'Drafts', 1], ['Private', 'Private', 1]];
+    return {
+      filters: defs.map(([id, label, n]) => ({ label, n, cls: 'chip' + (id === f ? ' on' : ''), sel: id === f ? 'true' : 'false', pick: () => this.setState({ f: id }) })),
+      list: C.filter((c) => f === 'all' || c.status === f).map((c, i) => ({ ...c, scls: scls[c.status], d: (i * 0.04).toFixed(2) + 's' }))
+    };
+  }
+}
+
+</script>
+</body>
+</html>

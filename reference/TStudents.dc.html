@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Altrio LMS — Teacher · Students</title>
+
+<link rel="stylesheet" href="./altrio.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<div class="kp app" style="min-height: 1060px; position: relative">
+<aside class="side" aria-label="Workspace navigation">
+<div style="padding: 4px 6px 12px"><span class="row ff" style="gap: 10px; font-size: 21px; font-weight: 700; letter-spacing: -.02em"><span style="width: 34px; height: 34px; border-radius: 10px; background: var(--brand); color: #fff; display: grid; place-items: center"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5zM12 6.5V19"></path></svg></span>Altrio<span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; padding: 3px 7px; border-radius: 6px; background: var(--brand-soft); color: var(--brand-ink); margin-left: -4px">LMS</span></span>
+</div>
+<button type="button" class="row" style="gap: 10px; padding: 10px; border-radius: 12px; border: 1px solid var(--line); background: var(--sunken); font: inherit; text-align: left; cursor: pointer; margin-bottom: 6px">
+<span style="width: 34px; height: 34px; border-radius: 9px; background: #1e1240; color: #c4b5fd; display: grid; place-items: center; font-weight: 700; font-family: Outfit">DP</span>
+<span class="col grow" style="min-width: 0"><b class="sm" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Dilshan Physics Academy</b><span class="xs t3">Owner · Pro plan</span></span><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9l4-4 4 4M8 15l4 4 4-4"></path></svg>
+</button>
+<nav class="col" aria-label="Main" style="gap: 2px">
+<p class="grp">Workspace</p>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg>Dashboard</a>
+<a class="navi on" href="TStudents.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"></path></svg>Students<span class="cnt">412</span></a>
+<a class="navi" href="TBatches.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>Batches &amp; teams</a>
+<a class="navi" href="TCourses.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5zM20 17v5H6.5A2.5 2.5 0 0 1 4 19.5"></path></svg>Courses</a>
+<a class="navi" href="TGrades.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>Assessments<span class="cnt">38</span></a>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM16.2 7.8a6 6 0 0 1 0 8.4M7.8 16.2a6 6 0 0 1 0-8.4M19 5a10 10 0 0 1 0 14M5 19A10 10 0 0 1 5 5"></path></svg>Live classes</a>
+<p class="grp">Manage</p>
+<a class="navi" href="TPayments.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3zM3 7l3-4h12l3 4M16 14h.01"></path></svg>Payments</a>
+<a class="navi" href="TStaff.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>Staff &amp; permissions</a>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11v3a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1zM16 8a5 5 0 0 1 0 8"></path></svg>Announcements</a>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg>Settings</a>
+</nav>
+<span class="grow"></span>
+<div class="col" style="gap: 10px; padding: 14px; border-radius: 14px; background: var(--brand-soft); margin-top: 16px">
+<div class="row sp xs"><b style="color: var(--brand-ink)">Storage</b><span class="t2">38.4 of 100 GB</span></div>
+<div class="bar"><span style="width: 38%"></span></div>
+<span class="xs t2">Videos use 31.2 GB</span>
+</div>
+<a href="Main.dc.html" class="row" style="gap: 10px; padding: 10px 8px; margin-top: 6px; border-top: 1px solid var(--line)"><span class="av" style="width: 34px; height: 34px; background: #ede9fe; color: #5b21b6">DF</span><span class="col grow"><b class="sm">Dilshan Fernando</b><span class="xs t3">dilshan@dpa.lk</span></span><span class="t3"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"></path></svg></span></a>
+</aside>
+
+<div class="main">
+<header class="top">
+<h1 class="h2" style="font-size: 18px">Students</h1>
+<span class="grow"></span>
+<label class="search hide-m"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3"></path></svg><input type="search" placeholder="Search students, courses, batches…" aria-label="Search"><kbd>⌘K</kbd></label>
+<button class="icb" type="button" aria-label="Notifications"><svg class="i s20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"></path></svg><span style="position: absolute; top: 8px; right: 9px; width: 8px; height: 8px; border-radius: 50%; background: var(--red); border: 2px solid #fff"></span></button>
+<button class="btn btn-p" type="button"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>Create</button>
+</header>
+
+<div class="page">
+<div class="row sp wr up a1" style="gap: 16px">
+<div class="col" style="gap: 4px"><h2 class="h1">Students</h2><p class="t2">412 active across 6 batches. Students can be in more than one batch.</p></div>
+<div class="row wr" style="gap: 8px"><button class="btn btn-s" type="button"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M5 21h14"></path></svg>Import CSV</button><button class="btn btn-p" type="button" onClick="{{openAdd}}"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>Add student</button></div>
+</div>
+
+<div class="card row wr up a2" style="gap: 16px; padding: 16px 20px; background: linear-gradient(90deg, var(--brand-soft), var(--surface) 70%)">
+<span style="width: 44px; height: 44px; border-radius: 12px; background: var(--brand); color: #fff; display: grid; place-items: center"><svg class="i s22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zM20 14h1v1h-1zM17 20h4v1h-4zM14 20h1v1h-1z"></path></svg></span>
+<div class="col grow" style="min-width: 220px"><b>Let students join on their own</b><span class="sm t2">Share the class code or link. New joins wait for your approval.</span></div>
+<div class="row" style="gap: 8px; padding: 6px 6px 6px 14px; border-radius: 10px; border: 1px dashed var(--brand-line); background: var(--surface)"><b class="ff" style="font-size: 18px; letter-spacing: .08em">DPA-27TH</b><button class="btn btn-soft sm" type="button" onClick="{{copy}}"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h12v12H9zM5 15H3V3h12v2"></path></svg>{{copyLabel}}</button></div>
+<label class="row sm" style="gap: 8px; font-weight: 600">Require approval<button type="button" class="tog {{apprCls}}" role="switch" aria-checked="{{apprSel}}" aria-label="Require approval" onClick="{{toggleAppr}}"></button></label>
+</div>
+
+<section class="card up a3" style="overflow: hidden">
+<div class="row sp wr" style="gap: 12px; padding: 14px 16px; border-bottom: 1px solid var(--line)">
+<div class="row wr" style="gap: 6px"><sc-for list="{{tabs}}" as="t" hint-placeholder-count="4"><button type="button" class="{{t.cls}}" onClick="{{t.pick}}" aria-pressed="{{t.sel}}">{{t.label}} <span style="opacity: .6">{{t.n}}</span></button></sc-for></div>
+<div class="row wr" style="gap: 8px">
+<label class="search" style="max-width: 240px; height: 34px"><svg class="i s15" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3"></path></svg><input type="search" placeholder="Name, index or phone" aria-label="Search students"></label>
+<label class="row sm" style="gap: 6px; height: 34px; padding: 0 10px; border: 1px solid var(--line-2); border-radius: 8px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 3H2l8 9.5V19l4 2v-8.5z"></path></svg><select aria-label="Batch" onChange="{{batchChange}}" style="border: 0; background: transparent; font: inherit; font-weight: 600; outline: none"><option value="all">All batches</option><option value="2027 A/L">2027 A/L Theory</option><option value="2026 Rev">2026 A/L Revision</option><option value="2028 A/L">2028 A/L Theory</option><option value="O/L">O/L Science</option></select></label>
+</div>
+</div>
+<sc-if value="{{hasSel}}" hint-placeholder-val="{{ false }}">
+<div class="row wr" style="gap: 10px; padding: 10px 16px; background: var(--deep); color: #fff; animation: kp-fade .2s both">
+<b class="sm">{{selCount}} selected</b><span class="grow"></span>
+<button class="btn sm" type="button" style="background: #2d1b5e; color: #fff"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>Assign to batch</button>
+<button class="btn sm" type="button" style="background: #2d1b5e; color: #fff"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5zM20 17v5H6.5A2.5 2.5 0 0 1 4 19.5"></path></svg>Enroll in course</button>
+<button class="btn sm" type="button" style="background: #2d1b5e; color: #fff"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>Send SMS</button>
+<button class="btn sm" type="button" onClick="{{clearSel}}" style="background: transparent; color: #cfc6ee">Clear</button>
+</div>
+</sc-if>
+<div style="overflow-x: auto">
+<table class="t" style="min-width: 980px">
+<thead><tr><th scope="col" style="width: 4%"><button type="button" class="cb {{allCls}}" aria-label="Select all" onClick="{{toggleAll}}" style="padding: 0"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg></button></th><th scope="col" style="width: 24%">Student</th><th scope="col" style="width: 20%">Batches &amp; courses</th><th scope="col" style="width: 13%">Parent phone</th><th scope="col" style="width: 13%">Course progress</th><th scope="col" style="width: 9%">Attendance</th><th scope="col" style="width: 8%">Dec fee</th><th scope="col" style="width: 9%">Last active</th></tr></thead>
+<tbody>
+<sc-for list="{{rows}}" as="s" hint-placeholder-count="8">
+<tr style="background: {{s.bg}}">
+<td><button type="button" class="cb {{s.cbCls}}" aria-label="Select {{s.name}}" onClick="{{s.toggle}}" style="padding: 0"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg></button></td>
+<th scope="row" style="text-align: left; font-weight: 400; background: transparent; padding: 12px 16px; border-bottom: 1px solid var(--line); color: var(--ink)"><span class="row" style="gap: 10px"><span class="av" style="width: 34px; height: 34px; {{s.av}}">{{s.ini}}</span><span class="col"><b style="font-size: 14px">{{s.name}}</b><span class="xs t3">{{s.idx}} · {{s.school}}</span></span></span></th>
+<td><span class="row wr" style="gap: 4px"><sc-for list="{{s.tags}}" as="g" hint-placeholder-count="2"><span class="tag {{g.c}}">{{g.t}}</span></sc-for></span></td>
+<td class="num t2">{{s.phone}}</td>
+<td><span class="row" style="gap: 8px"><span class="bar grow"><span style="width: {{s.prog}}"></span></span><span class="xs num t2" style="width: 32px">{{s.prog}}</span></span></td>
+<td><b class="num" style="color: {{s.attC}}">{{s.att}}</b></td>
+<td><span class="tag {{s.feeC}}">{{s.fee}}</span></td>
+<td class="t3 sm">{{s.last}}</td>
+</tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+<div class="row sp sm t3" style="padding: 12px 16px; border-top: 1px solid var(--line)"><span>Showing {{shown}} of 412</span><div class="row" style="gap: 6px"><button class="btn btn-s sm" type="button"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></button><button class="btn btn-s sm" type="button"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></button></div></div>
+</section>
+
+<sc-if value="{{addOpen}}" hint-placeholder-val="{{ false }}">
+<div class="scrim" role="dialog" aria-modal="true" aria-label="Add student">
+<form class="modal" onSubmit="{{save}}">
+<div class="cardh" style="padding: 18px 22px"><div class="col"><h3 class="h2">Add student</h3><span class="xs t3">They’ll get an SMS with a login link.</span></div><button type="button" class="icb" aria-label="Close" onClick="{{closeAdd}}"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"></path></svg></button></div>
+<div class="col" style="gap: 16px; padding: 20px 22px">
+<div class="g-m1" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+<label class="field"><span class="flabel">Full name</span><input class="inp" type="text" placeholder="e.g. Hiruni Wijesinghe"></label>
+<label class="field"><span class="flabel">Mobile (WhatsApp)</span><input class="inp" type="tel" placeholder="07X XXX XXXX"></label>
+<label class="field"><span class="flabel">Parent’s mobile</span><input class="inp" type="tel" placeholder="07X XXX XXXX"></label>
+<label class="field"><span class="flabel">School</span><input class="inp" type="text" placeholder="e.g. Visakha Vidyalaya"></label>
+</div>
+<div class="field"><span class="flabel">Add to batches</span><div class="row wr" style="gap: 6px"><sc-for list="{{pickBatches}}" as="b" hint-placeholder-count="4"><button type="button" class="{{b.cls}}" aria-pressed="{{b.sel}}" onClick="{{b.pick}}">{{b.label}}</button></sc-for></div></div>
+<label class="row sp" style="gap: 12px; padding: 12px 14px; border-radius: 12px; background: var(--sunken)"><span class="col"><b class="sm">Send login details by SMS</b><span class="xs t3">Uses 1 SMS credit · 1,840 left</span></span><button type="button" class="tog on" role="switch" aria-checked="true" aria-label="Send SMS"></button></label>
+</div>
+<div class="row" style="gap: 8px; justify-content: flex-end; padding: 14px 22px; border-top: 1px solid var(--line)"><button type="button" class="btn btn-s" onClick="{{closeAdd}}">Cancel</button><button type="submit" class="btn btn-p">Add student</button></div>
+</form>
+</div>
+</sc-if>
+<sc-if value="{{toast}}" hint-placeholder-val="{{ false }}"><div class="row" style="position: absolute; right: 24px; bottom: 24px; gap: 10px; padding: 12px 16px; border-radius: 12px; background: var(--ink); color: #fff; box-shadow: var(--pop); animation: kp-pop .3s both; z-index: 60"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><b class="sm">{{toast}}</b></div></sc-if>
+</div>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1060}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const st = this.state || {};
+    const tab = st.tab || 'all', batch = st.batch || 'all';
+    const sel = st.sel || {};
+    const pb = st.pb || { '2027 A/L': true };
+    const T = (t, c) => ({ t, c });
+    const S = [
+      { name: 'Sanduni Silva', idx: 'DPA-27-0142', school: 'Visakha Vidyalaya', ini: 'SS', av: 'background: #fce7f3; color: #9d174d', tags: [T('2027 A/L', 't-v'), T('Paper class', 't-n')], b: ['2027 A/L'], phone: '077 412 8890', prog: '64%', att: '96%', fee: 'Paid', last: '9:42 am', status: 'active' },
+      { name: 'Kavindu Rathnayake', idx: 'DPA-27-0087', school: 'Royal College', ini: 'KR', av: 'background: #dbeafe; color: #1e3a8a', tags: [T('2027 A/L', 't-v')], b: ['2027 A/L'], phone: '071 238 1045', prog: '58%', att: '91%', fee: 'Paid', last: '9:15 am', status: 'active' },
+      { name: 'Malsha Nanayakkara', idx: 'DPA-26-0311', school: 'Devi Balika', ini: 'MN', av: 'background: #d1fae5; color: #065f46', tags: [T('2026 Revision', 't-b'), T('Paper class', 't-n')], b: ['2026 Rev'], phone: '076 590 2231', prog: '81%', att: '88%', fee: 'Due', last: '8:58 am', status: 'active' },
+      { name: 'Hiruni Wijesinghe', idx: 'Pending', school: 'Musaeus College', ini: 'HW', av: 'background: #e0e7ff; color: #3730a3', tags: [T('2027 A/L', 't-v')], b: ['2027 A/L'], phone: '070 115 6672', prog: '0%', att: '—', fee: '—', last: 'Requested today', status: 'pending' },
+      { name: 'Tharindu Jayawardena', idx: 'DPA-OL-0044', school: 'Ananda College', ini: 'TJ', av: 'background: #fef3c7; color: #92400e', tags: [T('O/L Science', 't-t')], b: ['O/L'], phone: '072 664 3109', prog: '47%', att: '84%', fee: 'Paid', last: 'Yesterday', status: 'active' },
+      { name: 'Dulmini Perera', idx: 'DPA-28-0019', school: 'Holy Family Convent', ini: 'DP', av: 'background: #ffe4e6; color: #9f1239', tags: [T('2028 A/L', 't-a')], b: ['2028 A/L'], phone: '075 220 8194', prog: '12%', att: '62%', fee: 'Overdue', last: '12 days ago', status: 'inactive' },
+      { name: 'Yasiru Bandara', idx: 'DPA-27-0203', school: 'Trinity College', ini: 'YB', av: 'background: #ede9fe; color: #5b21b6', tags: [T('2027 A/L', 't-v'), T('Mechanics', 't-n')], b: ['2027 A/L'], phone: '077 903 4471', prog: '72%', att: '94%', fee: 'Paid', last: '2 hours ago', status: 'active' },
+      { name: 'Ishani Kumari', idx: 'DPA-26-0278', school: 'Sujatha Vidyalaya', ini: 'IK', av: 'background: #ccfbf1; color: #115e59', tags: [T('2026 Revision', 't-b')], b: ['2026 Rev'], phone: '071 776 0021', prog: '88%', att: '97%', fee: 'Paid', last: 'Yesterday', status: 'active' },
+      { name: 'Chamod Herath', idx: 'DPA-28-0033', school: 'Dharmaraja College', ini: 'CH', av: 'background: #fae8ff; color: #86198f', tags: [T('2028 A/L', 't-a')], b: ['2028 A/L'], phone: '070 448 9013', prog: '9%', att: '58%', fee: 'Due', last: '10 days ago', status: 'inactive' }
+    ].concat(st.added || []);
+    const list = S.filter((s) => (tab === 'all' || s.status === tab) && (batch === 'all' || s.b.includes(batch)));
+    const feeC = { Paid: 't-g', Due: 't-a', Overdue: 't-r', '—': 't-n' };
+    const rows = list.map((s) => ({ ...s, feeC: feeC[s.fee], attC: s.att === '—' ? 'var(--ink-3)' : parseInt(s.att) < 75 ? 'var(--red)' : 'var(--ink)', cbCls: sel[s.idx + s.name] ? 'on' : '', bg: sel[s.idx + s.name] ? 'var(--brand-soft)' : 'transparent',
+      toggle: () => this.setState({ sel: { ...sel, [s.idx + s.name]: !sel[s.idx + s.name] } }) }));
+    const nSel = Object.values(sel).filter(Boolean).length;
+    const counts = { all: 412, active: 399, pending: 4, inactive: 9 };
+    const tabs = [['all', 'All'], ['active', 'Active'], ['pending', 'Pending'], ['inactive', 'Inactive']].map(([id, label]) => ({ label, n: counts[id], cls: 'chip' + (id === tab ? ' on' : ''), sel: id === tab ? 'true' : 'false', pick: () => this.setState({ tab: id }) }));
+    return {
+      tabs, rows, shown: rows.length, hasSel: nSel > 0, selCount: nSel, allCls: nSel && nSel === rows.length ? 'on' : '',
+      toggleAll: () => { const all = nSel !== rows.length; const o = {}; if (all) rows.forEach((r) => { o[r.idx + r.name] = true; }); this.setState({ sel: o }); },
+      clearSel: () => this.setState({ sel: {} }),
+      batchChange: (e) => this.setState({ batch: e.target.value }),
+      copyLabel: st.copied ? 'Copied' : 'Copy link', copy: () => { this.setState({ copied: true }); setTimeout(() => this.setState({ copied: false }), 1600); },
+      apprCls: st.noAppr ? '' : 'on', apprSel: st.noAppr ? 'false' : 'true', toggleAppr: () => this.setState({ noAppr: !st.noAppr }),
+      addOpen: !!st.add, openAdd: () => this.setState({ add: true }), closeAdd: () => this.setState({ add: false }),
+      pickBatches: ['2027 A/L', '2026 Revision', '2028 A/L', 'O/L Science', 'Paper class'].map((l) => ({ label: l, cls: 'chip' + (pb[l] ? ' on' : ''), sel: pb[l] ? 'true' : 'false', pick: () => this.setState({ pb: { ...pb, [l]: !pb[l] } }) })),
+      save: (e) => { if (e && e.preventDefault) e.preventDefault(); const added = (st.added || []).concat([{ name: 'New student', idx: 'DPA-27-0413', school: 'Added just now', ini: 'NS', av: 'background: #f1ebfe; color: #5b21b6', tags: Object.keys(pb).filter((k) => pb[k]).map((k) => ({ t: k, c: 't-v' })), b: ['2027 A/L'], phone: '—', prog: '0%', att: '—', fee: '—', last: 'Just now', status: 'active' }]);
+        this.setState({ add: false, added, toast: 'Student added · login sent by SMS' }); setTimeout(() => this.setState({ toast: '' }), 2200); },
+      toast: st.toast || ''
+    };
+  }
+}
+
+</script>
+</body>
+</html>

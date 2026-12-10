@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Altrio LMS — Student · Home</title>
+
+<link rel="stylesheet" href="./altrio.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<div class="kp app" style="min-height: 1350px; position: relative">
+<aside class="side" aria-label="Student navigation">
+<div style="padding: 4px 6px 12px"><span class="row ff" style="gap: 10px; font-size: 21px; font-weight: 700; letter-spacing: -.02em"><span style="width: 34px; height: 34px; border-radius: 10px; background: var(--brand); color: #fff; display: grid; place-items: center"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5zM12 6.5V19"></path></svg></span>Altrio<span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; padding: 3px 7px; border-radius: 6px; background: var(--brand-soft); color: var(--brand-ink); margin-left: -4px">LMS</span></span>
+</div>
+<button type="button" class="row" style="gap: 10px; padding: 10px; border-radius: 12px; border: 1px solid var(--line); background: var(--sunken); font: inherit; text-align: left; cursor: pointer; margin-bottom: 6px">
+<span style="width: 34px; height: 34px; border-radius: 9px; background: #1e1240; color: #c4b5fd; display: grid; place-items: center; font-weight: 700; font-family: Outfit">DP</span>
+<span class="col grow" style="min-width: 0"><b class="sm" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Dilshan Physics Academy</b><span class="xs t3">1 of 3 workspaces</span></span><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9l4-4 4 4M8 15l4 4 4-4"></path></svg>
+</button>
+<nav class="col" aria-label="Main" style="gap: 2px">
+<p class="grp">Learn</p>
+<a class="navi on" href="SHome.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg>Home</a>
+<a class="navi" href="SCourse.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5zM20 17v5H6.5A2.5 2.5 0 0 1 4 19.5"></path></svg>My courses<span class="cnt">4</span></a>
+<a class="navi" href="SQuiz.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>Assignments<span class="cnt">3</span></a>
+<a class="navi" href="SHome.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM16.2 7.8a6 6 0 0 1 0 8.4M7.8 16.2a6 6 0 0 1 0-8.4M19 5a10 10 0 0 1 0 14M5 19A10 10 0 0 1 5 5"></path></svg>Live classes</a>
+<a class="navi" href="SJoin.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM16.2 7.8l-2.1 6.4-6.4 2.1 2.1-6.4z"></path></svg>Join &amp; enroll</a>
+<p class="grp">Account</p>
+<a class="navi" href="SHome.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3zM3 7l3-4h12l3 4M16 14h.01"></path></svg>My fees</a>
+<a class="navi" href="SHome.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM8.2 13.9L7 23l5-3 5 3-1.2-9.1"></path></svg>Certificates</a>
+<a class="navi" href="SHome.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg>Settings</a>
+</nav>
+<span class="grow"></span>
+<div class="col" style="gap: 8px; padding: 14px; border-radius: 14px; background: #1e1240; color: #fff; margin-top: 16px">
+<span class="row sm" style="gap: 8px; color: #fcd34d"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22c4 0 7-2.7 7-7 0-4-3-6-4-9-1.5 2-2 3-3 3-1 0-1.5-2-1.5-4C7 7 5 10 5 15c0 4.3 3 7 7 7z"></path></svg><b>12-day streak</b></span>
+<span class="xs" style="color: #cfc6ee">Study today to keep it going.</span>
+</div>
+<a href="Main.dc.html" class="row" style="gap: 10px; padding: 10px 8px; margin-top: 6px; border-top: 1px solid var(--line)"><span class="av" style="width: 34px; height: 34px; background: #fce7f3; color: #9d174d">SS</span><span class="col grow"><b class="sm">Sanduni Silva</b><span class="xs t3">2027 A/L · Physical Science</span></span><span class="t3"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"></path></svg></span></a>
+</aside>
+
+<div class="main">
+<header class="top">
+<h1 class="h2" style="font-size: 18px">Home</h1>
+<span class="grow"></span>
+<label class="search hide-m"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3"></path></svg><input type="search" placeholder="Search lessons, notes, questions…" aria-label="Search"><kbd>⌘K</kbd></label>
+<button class="icb" type="button" aria-label="Notifications"><svg class="i s20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"></path></svg><span style="position: absolute; top: 8px; right: 9px; width: 8px; height: 8px; border-radius: 50%; background: var(--red); border: 2px solid #fff"></span></button>
+<a class="btn btn-soft" href="SJoin.dc.html"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 2l-2 2m-7.6 7.6a5.5 5.5 0 1 1-7.8 7.8 5.5 5.5 0 0 1 7.8-7.8zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"></path></svg>Join with code</a>
+</header>
+
+<div class="page">
+<section class="card up a1" style="padding: 26px 28px; background: linear-gradient(120deg, var(--deep) 0%, var(--deep-2) 60%, #4c1d95 100%); color: #fff; border: 0; position: relative; overflow: hidden">
+<svg width="320" height="220" viewBox="0 0 320 220" aria-hidden="true" style="position: absolute; right: -20px; top: -20px; opacity: .22"><circle cx="220" cy="90" r="80" fill="none" stroke="#c4b5fd" stroke-width="1.5"/><circle cx="220" cy="90" r="120" fill="none" stroke="#c4b5fd" stroke-width="1" stroke-dasharray="3 6"/><circle cx="300" cy="90" r="6" fill="#c4b5fd"/><circle cx="140" cy="60" r="4" fill="#fff"/></svg>
+<div class="row sp wr" style="gap: 20px; position: relative">
+<div class="col" style="gap: 8px; max-width: 560px">
+<span class="sm" style="color: var(--brand-3); font-weight: 600">Good evening, Sanduni</span>
+<h2 class="ff" style="font-size: 30px; line-height: 1.15; font-weight: 600; letter-spacing: -0.02em">Pick up where you left off: Kirchhoff’s laws, part 2</h2>
+<span class="sm" style="color: #cfc4f5">Current Electricity · Unit 2 · 14:20 of 38:05 watched</span>
+<div class="row wr" style="gap: 10px; margin-top: 8px"><a class="btn btn-lg" href="#" data-dc-board="SCourse" style="background: #fff; color: var(--deep)"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true" style="fill: currentColor; stroke: none"><path d="M8 5v14l11-7z"></path></svg>Continue lesson</a><a class="btn btn-lg" href="#" data-dc-board="SQuiz" style="background: rgba(255,255,255,.12); color: #fff">Practice quiz</a></div>
+</div>
+<div class="col" style="gap: 10px; min-width: 220px">
+<div class="row" style="gap: 12px; padding: 12px 14px; border-radius: 14px; background: rgba(255,255,255,.1)"><span style="width: 36px; height: 36px; border-radius: 10px; background: #f97316; display: grid; place-items: center; color: #fff"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22c4 0 7-2.7 7-7 0-4-3-6-4-9-1.5 2-2 3-3 3-1 0-1.5-2-1.5-4C7 7 5 10 5 15c0 4.3 3 7 7 7z"></path></svg></span><div class="col"><b class="ff" style="font-size: 18px">12 days</b><span class="xs" style="color: #cfc4f5">Study streak · best 19</span></div></div>
+<div class="row" style="gap: 12px; padding: 12px 14px; border-radius: 14px; background: rgba(255,255,255,.1)"><span style="width: 36px; height: 36px; border-radius: 10px; background: var(--brand-2); display: grid; place-items: center; color: #fff"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM12 6v6l4 2"></path></svg></span><div class="col"><b class="ff" style="font-size: 18px">6h 40m</b><span class="xs" style="color: #cfc4f5">This week · goal 8h</span></div></div>
+</div>
+</div>
+</section>
+<div class="g-m1" style="display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 20px">
+<div class="col" style="gap: 20px">
+<section class="card up a2">
+<div class="cardh"><h3 class="h3">My courses</h3><div class="seg"><sc-for list="{{segs}}" as="s" hint-placeholder-count="2"><button type="button" class="{{s.cls}}" onClick="{{s.pick}}">{{s.label}}</button></sc-for></div></div>
+<div class="g-m1" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; padding: 18px 20px">
+<sc-for list="{{courses}}" as="c" hint-placeholder-count="4"><a href="#" data-dc-board="SCourse" class="lift col" style="border: 1px solid var(--line); border-radius: 14px; overflow: hidden; color: inherit; text-decoration: none; background: var(--surface)">
+<div style="height: 92px; background: {{c.bg}}; position: relative; padding: 14px"><span class="tag" style="background: rgba(255,255,255,.9); color: var(--ink)">{{c.ws}}</span><span class="ff" style="position: absolute; right: 14px; bottom: 6px; font-size: 42px; font-weight: 700; color: rgba(255,255,255,.35); line-height: 1">{{c.mark}}</span></div>
+<div class="col" style="padding: 14px; gap: 8px"><b class="ff" style="font-size: 16px">{{c.title}}</b><span class="xs t3">{{c.next}}</span><div class="row" style="gap: 10px"><span class="bar grow"><span style="width: {{c.pct}}"></span></span><b class="xs">{{c.pct}}</b></div></div>
+</a></sc-for>
+</div>
+</section>
+<section class="card up a3" style="overflow: hidden">
+<div class="cardh"><h3 class="h3">Due soon</h3><a class="btn btn-g sm" href="#">All assignments</a></div>
+<table class="t">
+<thead><tr><th scope="col" style="width: 44%">Task</th><th scope="col" style="width: 22%">Course</th><th scope="col" style="width: 18%">Due</th><th scope="col" style="width: 16%"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%)">Action</span></th></tr></thead>
+<tbody>
+<tr><th scope="row" style="text-align: left"><span class="row" style="gap: 10px"><span class="tag t-v">Quiz</span>Resistance &amp; resistivity · 20 MCQ</span></th><td class="sm t2">Current Electricity</td><td><span class="tag t-r">Tonight 11:59</span></td><td style="text-align: right"><a class="btn btn-p sm" href="#" data-dc-board="SQuiz">Start</a></td></tr>
+<tr><th scope="row" style="text-align: left"><span class="row" style="gap: 10px"><span class="tag t-b">Upload</span>Unit 2 structured questions</span></th><td class="sm t2">Current Electricity</td><td><span class="tag t-a">Fri, 11 Dec</span></td><td style="text-align: right"><button class="btn btn-s sm" type="button">Upload</button></td></tr>
+<tr><th scope="row" style="text-align: left"><span class="row" style="gap: 10px"><span class="tag t-t">Paper</span>Paper 15 · full past paper</span></th><td class="sm t2">2027 Paper class</td><td><span class="tag t-n">Sun, 13 Dec</span></td><td style="text-align: right"><button class="btn btn-s sm" type="button">Open</button></td></tr>
+</tbody>
+</table>
+</section>
+</div>
+<div class="col" style="gap: 20px">
+<section class="card up a2">
+<div class="cardh"><h3 class="h3">Today</h3><span class="xs t3">Thu, 10 Dec</span></div>
+<div class="col" style="padding: 8px 20px 18px; gap: 4px">
+<div class="row" style="gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line)"><div class="col" style="width: 50px"><b class="ff">4:00</b><span class="xs t3">PM</span></div><div class="col grow"><b class="sm">2027 Theory · live</b><span class="xs t3">Dilshan Fernando · Zoom</span></div><span class="tag t-r" style="gap: 5px"><span style="width: 6px; height: 6px; border-radius: 9px; background: currentColor"></span>Live soon</span></div>
+<div class="row" style="gap: 12px; padding: 12px 0"><div class="col" style="width: 50px"><b class="ff">7:30</b><span class="xs t3">PM</span></div><div class="col grow"><b class="sm">Chemistry · Organic recap</b><span class="xs t3">Nethmi Chem Lab · recording</span></div><span class="tag t-n">Recorded</span></div>
+<a class="btn btn-p" href="#" style="margin-top: 6px"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7l-7 5 7 5zM1 5h15v14H1z"></path></svg>Join 4:00 class</a>
+</div>
+</section>
+<section class="card up a3" style="padding: 18px 20px">
+<div class="row sp"><h3 class="h3">Latest result</h3><span class="tag t-g">Released</span></div>
+<div class="row" style="gap: 16px; margin-top: 14px">
+<svg width="84" height="84" viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="34" fill="none" stroke="var(--brand-soft)" stroke-width="10"/><circle cx="42" cy="42" r="34" fill="none" stroke="var(--brand)" stroke-width="10" stroke-linecap="round" stroke-dasharray="188 214" transform="rotate(-90 42 42)"/><text x="42" y="47" text-anchor="middle" font-family="Outfit" font-weight="600" font-size="18" fill="var(--ink)">88%</text></svg>
+<div class="col" style="gap: 4px"><b class="sm">Paper 14 · MCQ</b><span class="ff" style="font-size: 22px; font-weight: 600">44 / 50</span><span class="xs t3">Class rank 9 of 118 · avg 36.2</span></div>
+</div>
+<a class="btn btn-soft sm" href="#" style="margin-top: 14px; width: 100%">Review wrong answers (6)</a>
+</section>
+<section class="card up a4" style="padding: 18px 20px">
+<h3 class="h3">Announcements</h3>
+<div class="col" style="gap: 12px; margin-top: 12px">
+<div class="col" style="gap: 3px; padding-left: 12px; border-left: 3px solid var(--brand)"><b class="sm">Extra revision class on Saturday</b><span class="xs t3">Dilshan Physics Academy · 2h ago</span></div>
+<div class="col" style="gap: 3px; padding-left: 12px; border-left: 3px solid var(--line-2)"><b class="sm">December fee received, thank you</b><span class="xs t3">Receipt DPA-R-2612-0140 · Tue</span></div>
+</div>
+</section>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1350}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const st = this.state || {};
+    const seg = st.seg ?? 0;
+    const C = [
+      { title: 'Current Electricity', ws: 'Dilshan Physics', mark: 'Ω', next: 'Next: Kirchhoff’s laws, part 2', pct: '64%', bg: 'linear-gradient(135deg, #6d28d9, #a78bfa)', done: false },
+      { title: 'Mechanics · Unit 1–3', ws: 'Dilshan Physics', mark: 'F', next: 'Next: Circular motion recap', pct: '82%', bg: 'linear-gradient(135deg, #4c1d95, #7c3aed)', done: false },
+      { title: 'Organic Chemistry', ws: 'Nethmi Chem Lab', mark: 'C', next: 'Next: Reaction mechanisms', pct: '41%', bg: 'linear-gradient(135deg, #0f766e, #2dd4bf)', done: false },
+      { title: 'Combined Maths · Vectors', ws: 'Ravi Maths', mark: 'v', next: 'Next: Dot product exercises', pct: '23%', bg: 'linear-gradient(135deg, #1d4ed8, #60a5fa)', done: false },
+      { title: 'Measurements & Units', ws: 'Dilshan Physics', mark: 'm', next: 'Certificate ready', pct: '100%', bg: 'linear-gradient(135deg, #3730a3, #818cf8)', done: true }
+    ];
+    return {
+      segs: ['In progress', 'Completed'].map((l, i) => ({ label: l, cls: i === seg ? 'on' : '', pick: () => this.setState({ seg: i }) })),
+      courses: C.filter((c) => (seg === 1) === c.done)
+    };
+  }
+}
+
+</script>
+</body>
+</html>

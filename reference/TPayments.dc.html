@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Altrio LMS — Teacher · Payments</title>
+
+<link rel="stylesheet" href="./altrio.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<div class="kp app" style="min-height: 1250px; position: relative">
+<aside class="side" aria-label="Workspace navigation">
+<div style="padding: 4px 6px 12px"><span class="row ff" style="gap: 10px; font-size: 21px; font-weight: 700; letter-spacing: -.02em"><span style="width: 34px; height: 34px; border-radius: 10px; background: var(--brand); color: #fff; display: grid; place-items: center"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5zM12 6.5V19"></path></svg></span>Altrio<span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; padding: 3px 7px; border-radius: 6px; background: var(--brand-soft); color: var(--brand-ink); margin-left: -4px">LMS</span></span>
+</div>
+<button type="button" class="row" style="gap: 10px; padding: 10px; border-radius: 12px; border: 1px solid var(--line); background: var(--sunken); font: inherit; text-align: left; cursor: pointer; margin-bottom: 6px">
+<span style="width: 34px; height: 34px; border-radius: 9px; background: #1e1240; color: #c4b5fd; display: grid; place-items: center; font-weight: 700; font-family: Outfit">DP</span>
+<span class="col grow" style="min-width: 0"><b class="sm" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Dilshan Physics Academy</b><span class="xs t3">Owner · Pro plan</span></span><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9l4-4 4 4M8 15l4 4 4-4"></path></svg>
+</button>
+<nav class="col" aria-label="Main" style="gap: 2px">
+<p class="grp">Workspace</p>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg>Dashboard</a>
+<a class="navi" href="TStudents.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"></path></svg>Students<span class="cnt">412</span></a>
+<a class="navi" href="TBatches.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>Batches &amp; teams</a>
+<a class="navi" href="TCourses.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5zM20 17v5H6.5A2.5 2.5 0 0 1 4 19.5"></path></svg>Courses</a>
+<a class="navi" href="TGrades.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>Assessments<span class="cnt">38</span></a>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM16.2 7.8a6 6 0 0 1 0 8.4M7.8 16.2a6 6 0 0 1 0-8.4M19 5a10 10 0 0 1 0 14M5 19A10 10 0 0 1 5 5"></path></svg>Live classes</a>
+<p class="grp">Manage</p>
+<a class="navi on" href="TPayments.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3zM3 7l3-4h12l3 4M16 14h.01"></path></svg>Payments</a>
+<a class="navi" href="TStaff.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>Staff &amp; permissions</a>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11v3a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1zM16 8a5 5 0 0 1 0 8"></path></svg>Announcements</a>
+<a class="navi" href="TDashboard.dc.html"><svg class="i s18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg>Settings</a>
+</nav>
+<span class="grow"></span>
+<div class="col" style="gap: 10px; padding: 14px; border-radius: 14px; background: var(--brand-soft); margin-top: 16px">
+<div class="row sp xs"><b style="color: var(--brand-ink)">Storage</b><span class="t2">38.4 of 100 GB</span></div>
+<div class="bar"><span style="width: 38%"></span></div>
+<span class="xs t2">Videos use 31.2 GB</span>
+</div>
+<a href="Main.dc.html" class="row" style="gap: 10px; padding: 10px 8px; margin-top: 6px; border-top: 1px solid var(--line)"><span class="av" style="width: 34px; height: 34px; background: #ede9fe; color: #5b21b6">DF</span><span class="col grow"><b class="sm">Dilshan Fernando</b><span class="xs t3">dilshan@dpa.lk</span></span><span class="t3"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"></path></svg></span></a>
+</aside>
+
+<div class="main">
+<header class="top">
+<h1 class="h2" style="font-size: 18px">Payments</h1>
+<span class="grow"></span>
+<label class="search hide-m"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3"></path></svg><input type="search" placeholder="Search students, courses, batches…" aria-label="Search"><kbd>⌘K</kbd></label>
+<button class="icb" type="button" aria-label="Notifications"><svg class="i s20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"></path></svg><span style="position: absolute; top: 8px; right: 9px; width: 8px; height: 8px; border-radius: 50%; background: var(--red); border: 2px solid #fff"></span></button>
+<button class="btn btn-p" type="button"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>Create</button>
+</header>
+
+<div class="page">
+<div class="row sp wr up a1" style="gap: 16px">
+<div class="col" style="gap: 4px"><h2 class="h1">Payments</h2><p class="t2">Monthly class fees by batch. Record cash and bank slips, send SMS reminders, issue receipts.</p></div>
+<div class="row wr" style="gap: 8px"><div class="seg"><button type="button" class="on">December 2026</button><button type="button">November</button><button type="button">October</button></div><button class="btn btn-p" type="button"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2v20l3-2 3 2 3-2 3 2 3-2 2 2V2l-2 2-3-2-3 2-3-2-3 2-3-2zM8 8h8M8 12h8M8 16h5"></path></svg>Record payment</button></div>
+</div>
+<div class="g-m1" style="display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 18px">
+<section class="card up a2" style="padding: 22px; background: linear-gradient(135deg, var(--deep), var(--deep-2)); color: #fff; border: 0">
+<div class="row sp"><span class="sm" style="color: var(--brand-3); font-weight: 600">December collection</span><span class="tag" style="background: rgba(255,255,255,.12); color: #fff">Due 10 December</span></div>
+<div class="row wr" style="align-items: flex-end; gap: 12px; margin-top: 10px"><span class="ff" style="font-size: 40px; font-weight: 600; letter-spacing: -0.02em">LKR {{collected}}</span><span class="sm" style="color: #cfc4f5; padding-bottom: 8px">of LKR 1,462,000 expected</span></div>
+<div style="height: 10px; border-radius: 99px; background: rgba(255,255,255,.14); margin-top: 16px; overflow: hidden"><span style="display: block; height: 100%; width: {{pct}}; background: linear-gradient(90deg, var(--brand-2), #c4b5fd); border-radius: 99px; transition: width .4s"></span></div>
+<div class="row wr" style="gap: 28px; margin-top: 18px">
+<div class="col"><span class="xs" style="color: #b8acdf">Paid</span><b class="ff" style="font-size: 20px">{{pct}}</b></div>
+<div class="col"><span class="xs" style="color: #b8acdf">Students unpaid</span><b class="ff" style="font-size: 20px">{{unpaidN}}</b></div>
+<div class="col"><span class="xs" style="color: #b8acdf">Outstanding</span><b class="ff" style="font-size: 20px">LKR {{outstanding}}</b></div>
+<div class="col"><span class="xs" style="color: #b8acdf">Free / scholarship</span><b class="ff" style="font-size: 20px">12</b></div>
+</div>
+</section>
+<section class="card up a2" style="overflow: hidden">
+<div class="cardh"><h3 class="h3">By batch</h3><span class="xs t3">Paid / enrolled</span></div>
+<table class="t">
+<thead><tr><th scope="col" style="width: 44%">Batch</th><th scope="col" style="width: 22%">Fee</th><th scope="col" style="width: 34%">Paid</th></tr></thead>
+<tbody>
+<tr><th scope="row" style="text-align: left">2027 A/L Theory</th><td class="num">4,000</td><td><span class="row" style="gap: 8px"><span class="bar grow"><span style="width: 80%"></span></span><span class="xs num">114/142</span></span></td></tr>
+<tr><th scope="row" style="text-align: left">2026 Revision</th><td class="num">4,500</td><td><span class="row" style="gap: 8px"><span class="bar grow"><span style="width: 83%"></span></span><span class="xs num">80/96</span></span></td></tr>
+<tr><th scope="row" style="text-align: left">2028 Theory</th><td class="num">4,000</td><td><span class="row" style="gap: 8px"><span class="bar grow"><span style="width: 76%"></span></span><span class="xs num">44/58</span></span></td></tr>
+<tr><th scope="row" style="text-align: left">O/L Science · Gr 11</th><td class="num">2,500</td><td><span class="row" style="gap: 8px"><span class="bar grow"><span style="width: 84%"></span></span><span class="xs num">62/74</span></span></td></tr>
+<tr><th scope="row" style="text-align: left">Paper Class 2026</th><td class="num">1,500</td><td><span class="row" style="gap: 8px"><span class="bar grow"><span style="width: 83%"></span></span><span class="xs num">25/30</span></span></td></tr>
+</tbody>
+</table>
+</section>
+</div>
+<section class="card up a3" style="overflow: hidden">
+<div class="cardh wr" style="gap: 12px">
+<div class="row wr" style="gap: 6px"><sc-for list="{{tabs}}" as="t" hint-placeholder-count="3"><button type="button" class="{{t.cls}}" aria-pressed="{{t.sel}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for></div>
+<div class="row wr" style="gap: 8px"><sc-if value="{{hasSel}}" hint-placeholder-val="{{ false }}"><span class="sm" style="font-weight: 600; color: var(--brand-ink)">{{selN}} selected</span><button class="btn btn-soft sm" type="button" onClick="{{markSel}}"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>Mark paid</button></sc-if><button class="btn btn-s sm" type="button" onClick="{{remind}}"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"></path></svg>SMS reminder to unpaid</button></div>
+</div>
+<table class="t">
+<thead><tr><th scope="col" style="width: 5%"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap">Select</span></th><th scope="col" style="width: 27%">Student</th><th scope="col" style="width: 18%">Batch</th><th scope="col" style="width: 12%">Amount</th><th scope="col" style="width: 12%">Method</th><th scope="col" style="width: 12%">Status</th><th scope="col" style="width: 14%"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap">Actions</span></th></tr></thead>
+<tbody>
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="8"><tr>
+<td><button type="button" class="cb {{r.cbCls}}" role="checkbox" aria-checked="{{r.cbSel}}" aria-label="Select {{r.name}}" onClick="{{r.toggle}}"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg></button></td>
+<th scope="row" style="text-align: left"><span class="row" style="gap: 10px"><span class="av" style="width: 30px; height: 30px; {{r.av}}">{{r.ini}}</span><span class="col"><b class="sm">{{r.name}}</b><span class="xs t3">{{r.id}} · {{r.phone}}</span></span></span></th>
+<td class="sm t2">{{r.batch}}</td>
+<td class="num sm">{{r.amt}}</td>
+<td class="sm t2">{{r.method}}</td>
+<td><span class="tag {{r.tag}}">{{r.status}}</span></td>
+<td style="text-align: right"><sc-if value="{{r.paid}}" hint-placeholder-val="{{ true }}"><button class="btn btn-g sm" type="button" onClick="{{r.receipt}}"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2v20l3-2 3 2 3-2 3 2 3-2 2 2V2l-2 2-3-2-3 2-3-2-3 2-3-2zM8 8h8M8 12h8M8 16h5"></path></svg>Receipt</button></sc-if><sc-if value="{{r.unpaid}}" hint-placeholder-val="{{ false }}"><button class="btn btn-soft sm" type="button" onClick="{{r.mark}}">Mark paid</button></sc-if></td>
+</tr></sc-for>
+</tbody>
+</table>
+<div class="row sp sm t3" style="padding: 12px 20px; border-top: 1px solid var(--line)"><span>Showing 8 of 412 students</span><div class="row" style="gap: 6px"><button class="icb" type="button" aria-label="Previous page"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></button><button class="icb" type="button" aria-label="Next page"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></button></div></div>
+</section>
+<sc-if value="{{rcpt}}" hint-placeholder-val="{{ false }}">
+<div class="scrim" onClick="{{closeR}}"></div>
+<div class="modal" role="dialog" aria-label="Receipt" style="width: 400px">
+<div class="col" style="padding: 22px; gap: 14px">
+<div class="row sp"><span class="row ff" style="gap: 10px; font-size: 21px; font-weight: 700; letter-spacing: -.02em"><span style="width: 34px; height: 34px; border-radius: 10px; background: var(--brand); color: #fff; display: grid; place-items: center"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5zM12 6.5V19"></path></svg></span>Altrio<span style="font-size: 11px; font-weight: 700; letter-spacing: .08em; padding: 3px 7px; border-radius: 6px; background: var(--brand-soft); color: var(--brand-ink); margin-left: -4px">LMS</span></span>
+<button class="icb" type="button" aria-label="Close" onClick="{{closeR}}"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"></path></svg></button></div>
+<div class="col" style="gap: 2px"><span class="xs t3">Receipt DPA-R-2612-{{rcpt.no}}</span><b class="ff" style="font-size: 26px">LKR {{rcpt.amt}}</b><span class="sm t2">December 2026 class fee · {{rcpt.batch}}</span></div>
+<div class="col sm" style="gap: 8px; padding: 14px; border-radius: 12px; background: var(--sunken)">
+<div class="row sp"><span class="t3">Student</span><b>{{rcpt.name}}</b></div>
+<div class="row sp"><span class="t3">Student ID</span><b>{{rcpt.id}}</b></div>
+<div class="row sp"><span class="t3">Method</span><b>{{rcpt.method}}</b></div>
+<div class="row sp"><span class="t3">Received by</span><b>Chathuri Mendis</b></div>
+</div>
+<div class="row" style="gap: 8px"><button class="btn btn-s grow" type="button"><svg class="i s15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path></svg>PDF</button><button class="btn btn-p grow" type="button" onClick="{{closeR}}"><svg class="i s15" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"></path></svg>Send by SMS</button></div>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{toast}}" hint-placeholder-val="{{ false }}"><div class="row" role="status" style="position: absolute; bottom: 24px; left: 50%; transform: translateX(-50%); gap: 10px; padding: 12px 18px; border-radius: 12px; background: var(--ink); color: #fff; font-size: 14px; font-weight: 500; z-index: 30; animation: kp-pop .25s both"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>{{toast}}</div></sc-if>
+</div>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1250}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const st = this.state || {};
+    const paidSet = st.paid || {};
+    const sel = st.sel || {};
+    const tab = st.tab ?? 0;
+    const S = [
+      ['Sanduni Silva', 'SS', 'DPA-27-0142', '077 412 8890', '2027 A/L Theory', 4000, 'Bank slip', 1, 'background: #fce7f3; color: #9d174d'],
+      ['Kavindu Rathnayake', 'KR', 'DPA-27-0098', '071 230 4417', '2027 A/L Theory', 4000, '', 0, 'background: #dbeafe; color: #1e3a8a'],
+      ['Hiruni Wijesinghe', 'HW', 'DPA-26-0051', '076 889 1202', '2026 Revision', 4500, 'Card', 1, 'background: #e0e7ff; color: #3730a3'],
+      ['Yasiru Bandara', 'YB', 'DPA-27-0117', '070 556 9031', '2027 A/L Theory', 4000, '', 0, 'background: #ede9fe; color: #5b21b6'],
+      ['Thisara Gunawardena', 'TG', 'DPA-28-0022', '072 114 7765', '2028 Theory', 4000, '', 0, 'background: #fef3c7; color: #92400e'],
+      ['Dulmini Perera', 'DP', 'DPA-OL-0063', '077 908 3321', 'O/L Science · Gr 11', 2500, 'Cash', 1, 'background: #ffe4e6; color: #9f1239'],
+      ['Nimesh Fonseka', 'NF', 'DPA-26-0074', '075 341 0098', '2026 Revision', 4500, '', 0, 'background: #ccfbf1; color: #115e59'],
+      ['Ama Kulatunga', 'AK', 'DPA-PC-0011', '078 223 6540', 'Paper Class 2026', 1500, 'Cash', 1, 'background: #dcfce7; color: #166534']
+    ];
+    const isPaid = (i) => S[i][7] === 1 || !!paidSet[i];
+    let extra = 0, extraN = 0;
+    Object.keys(paidSet).forEach((k) => { extra += S[k][5]; extraN += 1; });
+    const col = 1184500 + extra;
+    const fmt = (n) => n.toLocaleString('en-US');
+    const idx = S.map((_, i) => i).filter((i) => tab === 0 || (tab === 1 ? isPaid(i) : !isPaid(i)));
+    const selKeys = Object.keys(sel).filter((k) => sel[k] && !isPaid(+k));
+    const mark = (list, msg) => { const n = { ...paidSet }; list.forEach((i) => { n[i] = true; }); this.setState({ paid: n, sel: {}, toast: msg }); clearTimeout(this._t); this._t = setTimeout(() => this.setState({ toast: '' }), 2400); };
+    const T = ['All', 'Paid', 'Unpaid'];
+    return {
+      collected: fmt(col), outstanding: fmt(1462000 - col), unpaidN: 75 - extraN, pct: Math.round(col / 1462000 * 100) + '%',
+      tabs: T.map((l, i) => ({ label: l, cls: 'chip' + (i === tab ? ' on' : ''), sel: i === tab ? 'true' : 'false', pick: () => this.setState({ tab: i }) })),
+      hasSel: selKeys.length > 0, selN: selKeys.length,
+      markSel: () => mark(selKeys.map(Number), selKeys.length + ' payments recorded'),
+      remind: () => { this.setState({ toast: 'SMS reminder queued for ' + (75 - extraN) + ' parents' }); clearTimeout(this._t); this._t = setTimeout(() => this.setState({ toast: '' }), 2400); },
+      rows: idx.map((i) => { const s = S[i]; const p = isPaid(i); return {
+        name: s[0], ini: s[1], id: s[2], phone: s[3], batch: s[4], amt: fmt(s[5]), method: p ? (s[6] || 'Cash') : '—', av: s[8],
+        paid: p, unpaid: !p, tag: p ? 't-g' : (i === 4 ? 't-r' : 't-a'), status: p ? 'Paid' : (i === 4 ? 'Overdue' : 'Unpaid'),
+        cbCls: sel[i] && !p ? 'on' : '', cbSel: sel[i] && !p ? 'true' : 'false',
+        toggle: () => { if (!p) this.setState({ sel: { ...sel, [i]: !sel[i] } }); },
+        mark: () => mark([i], 'Payment recorded for ' + s[0]),
+        receipt: () => this.setState({ rcpt: { no: String(140 + i).padStart(4, '0'), amt: fmt(s[5]), batch: s[4], name: s[0], id: s[2], method: s[6] || 'Cash' } })
+      }; }),
+      rcpt: st.rcpt || false, closeR: () => this.setState({ rcpt: false }), toast: st.toast || ''
+    };
+  }
+}
+
+</script>
+</body>
+</html>
