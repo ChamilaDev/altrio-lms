@@ -30,6 +30,7 @@ const tabsListVariants = cva("group/tabs-list inline-flex w-fit items-center", {
     variant: {
       segmented: "h-10 gap-0.5 rounded-lg bg-sunken p-1",
       chips: "flex-wrap gap-2",
+      underline: "w-full gap-1 overflow-x-auto border-b border-line px-3",
     },
   },
   defaultVariants: {
@@ -70,6 +71,7 @@ function TabsTrigger({
         // chips
         "group-data-[variant=chips]/tabs-list:h-8 group-data-[variant=chips]/tabs-list:rounded-full group-data-[variant=chips]/tabs-list:border group-data-[variant=chips]/tabs-list:border-line-2 group-data-[variant=chips]/tabs-list:bg-surface group-data-[variant=chips]/tabs-list:px-3.5 group-data-[variant=chips]/tabs-list:text-ink-2 group-data-[variant=chips]/tabs-list:hover:bg-sunken",
         "group-data-[variant=chips]/tabs-list:data-active:border-ink group-data-[variant=chips]/tabs-list:data-active:bg-ink group-data-[variant=chips]/tabs-list:data-active:text-primary-foreground",
+        "group-data-[variant=underline]/tabs-list:h-11 group-data-[variant=underline]/tabs-list:px-3.5 group-data-[variant=underline]/tabs-list:text-[14px] group-data-[variant=underline]/tabs-list:text-ink-3 group-data-[variant=underline]/tabs-list:hover:text-ink group-data-[variant=underline]/tabs-list:data-active:text-brand-ink group-data-[variant=underline]/tabs-list:data-active:shadow-[inset_0_-2px_0_var(--brand)]",
         "group-data-[variant=chips]/tabs-list:[&_[data-count]]:bg-sunken group-data-[variant=chips]/tabs-list:data-active:[&_[data-count]]:bg-ink-2",
         className
       )}
