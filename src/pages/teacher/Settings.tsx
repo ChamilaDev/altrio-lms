@@ -1,16 +1,19 @@
+import { Check, X } from "lucide-react"
 import { toast } from "sonner"
 
 import { PageHeader } from "@/components/shared/PageHeader"
 import { ResetDemoButton } from "@/components/shared/ResetDemoButton"
 import { Label } from "@/components/ui/label"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
-import { ROLE_LABEL, ROLES, type Role } from "@/lib/permissions"
+import { can, PERMISSIONS, ROLE_LABEL, ROLES, type Role } from "@/lib/permissions"
 import { useSession } from "@/store/session"
+import { useWorkspace } from "@/store/workspace"
 
 /** Placeholder Settings: workspace name and class code come in a later step. The demo controls work now. */
 export default function TSettings() {
   const role = useSession((s) => s.viewAsRole)
   const setRole = useSession((s) => s.setViewAsRole)
+  const overrides = useWorkspace((s) => s.overrides)
 
   return (
     <>
@@ -46,6 +49,24 @@ export default function TSettings() {
             </Select>
           </div>
           <ResetDemoButton />
+        </div>
+        <div className="border-t border-line px-5 py-4">
+          <p className="mb-2.5 text-[13px] font-semibold text-ink">What a {ROLE_LABEL[role]} can do</p>
+          <ul className="grid gap-x-6 gap-y-1.5 text-[13px] sm:grid-cols-2 lg:grid-cols-3">
+            {PERMISSIONS.map((p) => {
+              const on = can(role, p.key, overrides)
+              return (
+                <li key={p.key} className={on ? "flex items-center gap-2 text-ink" : "flex items-center gap-2 text-ink-3"}>
+                  {on ? <Check className="size-4 text-green" aria-hidden /> : <X className="size-4" aria-hidden />}
+                  <span>
+                    <span className="sr-only">{on ? "Allowed: " : "Not allowed: "}</span>
+                    {p.label}
+                  </span>
+                </li>
+              )
+            })}
+          </ul>
+          <p className="mt-3 text-[12px] text-ink-3">Change these in Staff &amp; permissions. Nav items and buttons follow straight away.</p>
         </div>
       </section>
     </>

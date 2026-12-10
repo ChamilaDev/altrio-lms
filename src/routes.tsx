@@ -1,6 +1,7 @@
 import { createBrowserRouter, Navigate } from "react-router-dom"
 
 import { AppShell } from "@/components/layout/AppShell"
+import { RequirePermission } from "@/components/layout/RequirePermission"
 import { RedirectIfSignedIn, RequireRole } from "@/components/layout/RouteGuards"
 import NotFound from "@/pages/NotFound"
 import SignIn from "@/pages/SignIn"
@@ -51,15 +52,15 @@ export const router = createBrowserRouter([
     ),
     children: [
       { index: true, handle: t("Dashboard"), element: <TDashboard /> },
-      { path: "students", handle: t("Students"), element: <TStudents /> },
+      { path: "students", handle: t("Students"), element: <RequirePermission perm="students.approve"><TStudents /></RequirePermission> },
       { path: "batches", handle: t("Batches & teams"), element: <TBatches /> },
-      { path: "courses", handle: t("Courses"), element: <TCourses /> },
-      { path: "courses/:id", handle: t("Course builder"), element: <TCourseBuilder /> },
-      { path: "assessments", handle: t("Assessments"), element: <TAssessments /> },
-      { path: "payments", handle: t("Payments"), element: <TPayments /> },
-      { path: "staff", handle: t("Staff & permissions"), element: <TStaff /> },
-      { path: "live", handle: t("Live classes"), element: <TLive /> },
-      { path: "announcements", handle: t("Announcements"), element: <TAnnouncements /> },
+      { path: "courses", handle: t("Courses"), element: <RequirePermission perm="content.upload"><TCourses /></RequirePermission> },
+      { path: "courses/:id", handle: t("Course builder"), element: <RequirePermission perm="content.upload"><TCourseBuilder /></RequirePermission> },
+      { path: "assessments", handle: t("Assessments"), element: <RequirePermission perm="grading.mark"><TAssessments /></RequirePermission> },
+      { path: "payments", handle: t("Payments"), element: <RequirePermission perm="payments.view"><TPayments /></RequirePermission> },
+      { path: "staff", handle: t("Staff & permissions"), element: <RequirePermission perm="workspace.manage"><TStaff /></RequirePermission> },
+      { path: "live", handle: t("Live classes"), element: <RequirePermission perm="live.run"><TLive /></RequirePermission> },
+      { path: "announcements", handle: t("Announcements"), element: <RequirePermission perm="comms.send"><TAnnouncements /></RequirePermission> },
       { path: "settings", handle: t("Settings"), element: <TSettings /> },
       { path: "*", handle: t("Not found"), element: <NotFound /> },
     ],

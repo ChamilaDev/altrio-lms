@@ -119,9 +119,23 @@ interface SmsDialogProps {
   credits: number
   /** Return false if the send failed (e.g. not enough credits). */
   onSend: (message: string, creditsNeeded: number) => boolean
+  title?: string
+  description?: string
+  defaultMessage?: string
 }
 
-export function SendSmsDialog({ open, onOpenChange, recipients, credits, onSend }: SmsDialogProps) {
+const CLASS_MESSAGE = "Hi! Thursday's class starts at 4:00 pm on Zoom. Please join 5 minutes early. – Dilshan Physics Academy"
+
+export function SendSmsDialog({
+  open,
+  onOpenChange,
+  recipients,
+  credits,
+  onSend,
+  title = "Send SMS",
+  description,
+  defaultMessage = CLASS_MESSAGE,
+}: SmsDialogProps) {
   const {
     register,
     control,
@@ -131,7 +145,7 @@ export function SendSmsDialog({ open, onOpenChange, recipients, credits, onSend 
     formState: { errors, isSubmitting },
   } = useForm<z.infer<typeof smsSchema>>({
     resolver: zodResolver(smsSchema),
-    defaultValues: { message: "Hi! Thursday's class starts at 4:00 pm on Zoom. Please join 5 minutes early. – Dilshan Physics Academy" },
+    defaultValues: { message: defaultMessage },
   })
   const message = useWatch({ control, name: "message" }) ?? ""
   const segments = Math.max(1, Math.ceil(message.length / SMS_SEGMENT))
@@ -153,9 +167,9 @@ export function SendSmsDialog({ open, onOpenChange, recipients, credits, onSend 
     <Dialog open={open} onOpenChange={(o) => !isSubmitting && onOpenChange(o)}>
       <DialogContent className="sm:max-w-[520px]">
         <DialogHeader>
-          <DialogTitle>Send SMS</DialogTitle>
+          <DialogTitle>{title}</DialogTitle>
           <DialogDescription>
-            To {recipients} student{recipients === 1 ? "" : "s"} and their parents’ numbers on file.
+            {description ?? `To ${recipients} student${recipients === 1 ? "" : "s"} and their parents’ numbers on file.`}
           </DialogDescription>
         </DialogHeader>
         <form id="sms-form" noValidate onSubmit={handleSubmit(submit)} className="flex flex-col gap-1.5">

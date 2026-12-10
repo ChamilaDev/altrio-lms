@@ -149,7 +149,9 @@ interface WorkspaceState extends Seed {
   addBatch: (batch: Omit<Batch, "id">) => Batch
   updateBatch: (id: string, patch: Partial<Batch>) => void
   // staff & permissions
-  inviteStaff: (input: { email: string; role: Role; batchIds: string[] | "all"; require2fa: boolean }) => StaffMember
+  inviteStaff: (input: { name?: string; email: string; role: Role; batchIds: string[] | "all"; require2fa: boolean }) => StaffMember
+  updateStaff: (id: string, patch: Partial<Omit<StaffMember, "id">>) => void
+  removeStaff: (id: string) => void
   saveOverrides: (overrides: Overrides) => void
   // settings
   setClassCode: (code: string) => void
@@ -436,9 +438,9 @@ export const useWorkspace = create<WorkspaceState>()(
 
         updateBatch: (id, patch) => set({ batches: get().batches.map((b) => (b.id === id ? { ...b, ...patch } : b)) }),
 
-        inviteStaff: ({ email, role, batchIds, require2fa }) => {
+        inviteStaff: ({ name: given, email, role, batchIds, require2fa }) => {
           const local = email.split("@")[0].replace(/[._-]+/g, " ")
-          const name = local.replace(/\b\w/g, (c) => c.toUpperCase())
+          const name = given?.trim() || local.replace(/\b\w/g, (c) => c.toUpperCase())
           const member: StaffMember = {
             id: `staff-${Date.now().toString(36)}`,
             name,
@@ -454,6 +456,9 @@ export const useWorkspace = create<WorkspaceState>()(
           set({ staff: [...get().staff, member] })
           return member
         },
+
+        updateStaff: (id, patch) => set({ staff: get().staff.map((m) => (m.id === id ? { ...m, ...patch } : m)) }),
+        removeStaff: (id) => set({ staff: get().staff.filter((m) => m.id !== id) }),
 
         saveOverrides: (overrides) => set({ overrides }),
         setClassCode: (classCode) => set({ classCode: classCode.trim().toUpperCase() }),

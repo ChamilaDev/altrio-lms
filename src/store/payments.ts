@@ -61,6 +61,22 @@ function seedReceipts(): Record<string, Receipt> {
       date: "2026-12-05",
     }
   }
+  // November 2026 is closed: everyone paid except students already behind on fees
+  let nov = 288
+  for (const s of STUDENTS) {
+    if (s.status === "pending" || s.fee === "overdue" || s.id === STUDENT_ME.id) continue
+    const { amount } = monthlyFeeFor(s)
+    if (!amount) continue
+    out[key(s.id, "2026-11")] = {
+      number: `RC-2611-${String(nov++).padStart(4, "0")}`,
+      studentId: s.id,
+      month: "2026-11",
+      amount,
+      method: "Cash",
+      receivedBy: "Nadeesha Peris",
+      date: "2026-11-06",
+    }
+  }
   // Sanduni's earlier months, for the student Fees page
   for (const [month, day, num] of [["2026-10", "2026-10-06", "RC-2610-0291"], ["2026-11", "2026-11-04", "RC-2611-0303"]] as const) {
     out[key(STUDENT_ME.id, month)] = {
@@ -76,6 +92,31 @@ function seedReceipts(): Record<string, Receipt> {
   return out
 }
 
+/** A month's summary from paid counts per batch (enrolment as in December). */
+function monthSummary(paid: Record<string, number>): FeeSummary {
+  const byBatch = FEES_DEC_2026.byBatch.map((b) => ({ batchId: b.batchId, of: b.of, paid: paid[b.batchId] ?? 0 }))
+  return { ...computeSummary(byBatch), freeStudents: FEES_DEC_2026.freeStudents, byBatch }
+}
+
+/**
+ * Totals worked out from the per-batch counts, so they can never drift from the table:
+ * expected = Σ enrolled × fee, collected = Σ paid × fee, outstanding = expected − collected.
+ */
+export function computeSummary(byBatch: FeeSummary["byBatch"]) {
+  let expected = 0
+  let collected = 0
+  let unpaidStudents = 0
+  for (const b of byBatch) {
+    const fee = BATCHES.find((x) => x.id === b.batchId)?.monthlyFee ?? 0
+    expected += b.of * fee
+    collected += b.paid * fee
+    unpaidStudents += b.of - b.paid
+  }
+  const outstanding = expected - collected
+  const pct = expected ? Math.round((collected / expected) * 100) : 0
+  return { expected, collected, outstanding, unpaidStudents, pct }
+}
+
 const seed = () => ({
   receipts: seedReceipts(),
   summaries: {
@@ -87,6 +128,9 @@ const seed = () => ({
       freeStudents: FEES_DEC_2026.freeStudents,
       byBatch: FEES_DEC_2026.byBatch.map((b) => ({ ...b })),
     },
+    // November is almost fully collected; January opens on 10 Jan with nothing paid yet
+    "2026-11": monthSummary({ b27t: 136, b26r: 93, b28t: 55, bol11: 72, bpc26: 29 }),
+    "2027-01": monthSummary({}),
   } as Record<string, FeeSummary>,
   nextReceiptNo: PAID_SO_FAR + 1,
 })
@@ -107,7 +151,8 @@ export const usePayments = create<PaymentsState>()(
         const students = useWorkspace.getState().students
         const receipts = { ...s.receipts }
         let summary = s.summaries[month] ? structuredClone(s.summaries[month]) : undefined
-        let seq = s.nextReceiptNo
+        // receipt numbers run per month: next after the receipts already issued that month
+        let seq = summary ? summary.byBatch.reduce((n, b) => n + b.paid, 0) + 1 : s.nextReceiptNo
         const issued: Receipt[] = []
         const [yyyy, mm] = month.split("-")
 
@@ -139,7 +184,7 @@ export const usePayments = create<PaymentsState>()(
         if (issued.length) {
           set({
             receipts,
-            nextReceiptNo: seq,
+            nextReceiptNo: month === CURRENT_MONTH ? seq : s.nextReceiptNo,
             summaries: summary ? { ...s.summaries, [month]: summary } : s.summaries,
           })
         }
@@ -150,7 +195,9 @@ export const usePayments = create<PaymentsState>()(
     }),
     {
       name: "altrio:payments",
-      version: 1,
+      version: 2,
+      // v2 adds November and January; start from fresh seed data
+      migrate: () => seed() as unknown as PaymentsState,
       storage: createJSONStorage(() => localStorage),
     }
   )
