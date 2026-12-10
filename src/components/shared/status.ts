@@ -34,3 +34,14 @@ export const COURSE_STATUS_TAG: Record<"published" | "draft" | "private", { tone
   draft: { tone: "amber", label: "Draft" },
   private: { tone: "neutral", label: "Private" },
 }
+
+/** Soft icon tiles / highlights per tone (Needs attention, stat icons). */
+export const TONE_TILE: Record<Tone, string> = {
+  violet: "bg-brand-soft text-brand",
+  green: "bg-green-bg text-green",
+  amber: "bg-amber-bg text-amber",
+  red: "bg-red-bg text-red",
+  blue: "bg-blue-bg text-blue",
+  teal: "bg-teal-bg text-teal",
+  neutral: "bg-sunken text-ink-2",
+}

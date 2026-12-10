@@ -214,4 +214,12 @@ export const DASHBOARD = {
   ],
 };
 
+/** Latest submissions shown on the teacher dashboard (score null = waiting to be marked). */
+export const RECENT_SUBMISSIONS: { id: string; studentId: string; assessment: string; batchId: string; submitted: string; score: number | null; of: number; auto: boolean }[] = [
+  { id: "rs1", studentId: "DPA-27-0142", assessment: "Paper 14 · MCQ", batchId: "b27t", submitted: "9:42 am", score: 44, of: 50, auto: true },
+  { id: "rs2", studentId: "DPA-27-0087", assessment: "Paper 14 · structured", batchId: "b27t", submitted: "9:15 am", score: null, of: 15, auto: false },
+  { id: "rs3", studentId: "DPA-26-0311", assessment: "Paper 14 · MCQ", batchId: "b26r", submitted: "8:58 am", score: 39, of: 50, auto: true },
+  { id: "rs4", studentId: "DPA-OL-0044", assessment: "Lab report · Ohm’s law", batchId: "bol11", submitted: "Yesterday", score: null, of: 20, auto: false },
+];
+
 export const formatLKR = (n: number) => "LKR " + n.toLocaleString("en-US");
