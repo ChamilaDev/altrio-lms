@@ -5,6 +5,7 @@ const FILL = {
   green: "bg-green",
   amber: "bg-amber",
   red: "bg-red",
+  teal: "bg-teal",
   light: "bg-brand-3",
 } as const
 

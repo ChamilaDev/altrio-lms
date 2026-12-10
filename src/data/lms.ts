@@ -114,7 +114,7 @@ export const COURSES: Course[] = [
     units: [
       { id: "u1", title: "Unit 1 · Basics", lessons: [
         { id: "u1l1", title: "Charge, current and drift velocity", type: "video", meta: "Video · 32 min" },
-        { id: "u1l2", title: "Ohm’s law experiment demo", type: "youtube", meta: "YouTube · 9 min", youtubeUrl: "https://www.youtube.com/watch?v=REPLACE_ME" },
+        { id: "u1l2", title: "Ohm’s law experiment demo", type: "youtube", meta: "YouTube · 9 min", youtubeUrl: "https://youtu.be/ohms-law-demo" },
         { id: "u1l3", title: "Resistance & resistivity quiz", type: "quiz", meta: "Quiz · 20 MCQ" },
       ] },
       { id: "u2", title: "Unit 2 · Kirchhoff’s laws", lessons: [
