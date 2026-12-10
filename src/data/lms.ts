@@ -20,6 +20,8 @@ export const WORKSPACES = [
   { id: "ncl", name: "Nethmi Chem Lab", owner: "Nethmi Rajapaksha", initials: "NC", color: av("#0f766e", "#ffffff"), code: "NCL-27", plan: "Starter", subject: "A/L chemistry", students: 188, storageUsedGb: 9.1, storageGb: 25 },
   { id: "rvm", name: "Ravi Maths", owner: "Ravi Gunatilake", initials: "RM", color: av("#1d4ed8", "#ffffff"), code: "RVM-CM27", plan: "Starter", subject: "Combined maths", students: 240, storageUsedGb: 12.6, storageGb: 25 },
   { id: "sbh", name: "Sahan Biology Hub", owner: "Sahan Wickramasinghe", initials: "SB", color: av("#f3f1f9", "#6b6585"), code: "SBH-27", plan: "Starter", subject: "A/L biology", students: 131, storageUsedGb: 4.2, storageGb: 25 },
+  // Not one of Sanduni's workspaces yet: lets the Join page show a code that really joins.
+  { id: "lea", name: "Lakmini English Academy", owner: "Lakmini Perera", initials: "LE", color: av("#be123c", "#ffffff"), code: "LEA-ENG27", plan: "Starter", subject: "English for A/L & O/L · online", students: 156, storageUsedGb: 3.8, storageGb: 25 },
 ];
 
 /* ---------------- Batches (Dilshan Physics Academy) ---------------- */

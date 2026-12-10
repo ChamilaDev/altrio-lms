@@ -144,6 +144,8 @@ interface WorkspaceState extends Seed {
   // student-side joining
   joinBatch: (studentId: string, batchId: string) => JoinResult
   enrollCourse: (studentId: string, courseId: string) => JoinResult
+  /** Request a place in another teacher's batch (their store isn't part of this demo). */
+  requestExternal: (studentId: string, refId: string) => JoinResult
   joinWorkspaceByCode: (code: string) => { workspaceId: string; status: StudentWorkspace["status"] | "already" } | null
   // batches
   addBatch: (batch: Omit<Batch, "id">) => Batch
@@ -418,6 +420,14 @@ export const useWorkspace = create<WorkspaceState>()(
             return "already"
           set({ enrollments: [...s.enrollments, { studentId, kind: "course", refId: courseId, status: "enrolled" }] })
           return "enrolled"
+        },
+
+        requestExternal: (studentId, refId) => {
+          const s = get()
+          const existing = s.enrollments.find((e) => e.studentId === studentId && e.refId === refId)
+          if (existing) return existing.status === "enrolled" ? "already" : "pending"
+          set({ enrollments: [...s.enrollments, { studentId, kind: "batch", refId, status: "pending" }] })
+          return "pending"
         },
 
         joinWorkspaceByCode: (code) => {
